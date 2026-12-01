@@ -1,9 +1,9 @@
 {
-  "merged_at": "2026-11-30",
+  "merged_at": "2026-12-01",
   "source_commits": {
-    "duvida13/ChatGPT-Daily-Job-Search-Rope-Access-": "6e3140cce1a560ea30301a18680655f713159273",
-    "duvida13/rope-access-job-search": "aee757dde0e52b4b275f3d92a534c4e6e02b105d",
+    "duvida13/ChatGPT-Daily-Job-Search-Rope-Access-": "3465037a7b56ddf4b93e663ce6be7d73666cbacf",
+    "duvida13/rope-access-job-search": "459dce789aff582e357084067963feafa027e0e6",
     "duvida13/GROK-Rope-Access-Job-Search": "e81dee6440b9dc18513f8be15986c6e519151a64",
-    "duvida13/GROK-BOT": "1ed1f5d8b75d0d4c77d71476083a0d962a376dbd"
+    "duvida13/GROK-BOT": "28fd966a173459d1d79e38a88c36b93089949cbf"
   }
 }
