@@ -540,3 +540,8 @@ The cumulative vacancy row remains under Norway pending a confirmable location. 
 
 - Grok Bot’s 12 November observation was assigned to France in the combined index. [Previous source](https://github.com/duvida13/GROK-BOT/blob/58a440e1b6f2669bdba72afeb8ec1be2bac4a9f8/finds/2026-11-12.md)
 - The 26 November digest identifies the same advert ID in Mouscron, Belgium. It reports IRATA Level 2 or 3 for a January 2027 start. The current index uses Belgium. [Current source](https://github.com/duvida13/GROK-BOT/blob/b0b8c5cf19dcdd39d6cb5430ba7a731ffe568a7a/finds/2026-11-26.md)
+
+## [Ymatch Senior Rope Access Technician (IRATA Level 3)](https://www.ymatch.nl/vacatures/senior-rope-acces-technician-irata-level-3/) — country
+
+- Claude’s 26 August observation lists Belgium and marks the vacancy unverified. [Earlier source](https://github.com/duvida13/rope-access-job-search/blob/main/digests/2026-08-26.md)
+- Grok Bot’s 4 December digest labels the role Netherlands and reports that the page redirects to a general listing. The location remains unresolved. [Current source](https://github.com/duvida13/GROK-BOT/blob/3871845ed06bf782f76564c6a64e3ecf34a8d609/finds/2026-12-04.md)

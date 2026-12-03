@@ -80,3 +80,5 @@ Each requested merge has its own folder. For runs after the 29 September baselin
 - [2026-12-01-01](2026-12-01-01/) — 5 new non-closed individual links, 14 rechecks, 2 URL-matched closures, 0 reopenings, and 0 unresolved status conflicts.
 
 - [2026-12-02-01](2026-12-02-01/) — 3 new non-closed individual links, 15 rechecks, 10 URL-matched closures, 0 reopenings, and 0 unresolved status conflicts.
+
+- [2026-12-04-01](2026-12-04-01/) — 64 new non-closed individual links, 34 rechecks, 13 URL-matched closures or expirations, 1 link needing review, 0 reopenings, and 0 unresolved status conflicts.

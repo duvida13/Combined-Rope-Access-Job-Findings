@@ -9,31 +9,31 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 ## Countries
 
 - [Austria (28)](#austria)
-- [Belgium (110)](#belgium)
+- [Belgium (113)](#belgium)
 - [Country needs review (37)](#country-needs-review)
 - [Czechia (9)](#czechia)
 - [Denmark (78)](#denmark)
 - [Estonia (2)](#estonia)
 - [Finland (3)](#finland)
-- [France (1218)](#france)
-- [Germany (439)](#germany)
+- [France (1265)](#france)
+- [Germany (442)](#germany)
 - [Iceland (1)](#iceland)
 - [Ireland (94)](#ireland)
-- [Italy (292)](#italy)
+- [Italy (293)](#italy)
 - [Latvia (5)](#latvia)
 - [Lithuania (4)](#lithuania)
-- [Luxembourg (23)](#luxembourg)
+- [Luxembourg (24)](#luxembourg)
 - [Monaco (6)](#monaco)
 - [Multiple countries / regions (61)](#multiple-countries--regions)
 - [Netherlands (148)](#netherlands)
 - [Norway (179)](#norway)
-- [Poland (39)](#poland)
+- [Poland (40)](#poland)
 - [Portugal (137)](#portugal)
 - [Romania (33)](#romania)
-- [Spain (323)](#spain)
+- [Spain (325)](#spain)
 - [Sweden (40)](#sweden)
-- [Switzerland (93)](#switzerland)
-- [United Kingdom (848)](#united-kingdom)
+- [Switzerland (94)](#switzerland)
+- [United Kingdom (854)](#united-kingdom)
 
 ## Austria
 
@@ -63,7 +63,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 
 - [Industrial rope access technician – building, façade & monument cleaning](https://www.zweiseil.at/en/careers/building-and-heritage-cleaning/) — Grok Bot; last reported 2026-11-11
 - [Multi-skilled tradesperson / trainee rope access technician](https://www.zweiseil.at/en/careers/trainee-rope-access-technician/) — Grok Bot; last reported 2026-11-11
-- [Trainee rope access technician without trade qualification](https://www.zweiseil.at/en/careers/trainee-without-trade-qualification/) — Grok Bot; last reported 2026-12-02
+- [Trainee rope access technician without trade qualification](https://www.zweiseil.at/en/careers/trainee-without-trade-qualification/) — Grok Bot; last reported 2026-12-04
 - [Industrial rope access technician – sheet metal & roofing](https://www.zweiseil.at/en/careers/sheet-metal-and-roofing/) — Grok Bot; last reported 2026-11-11
 - [Industrial rope access technician – masonry, rendering & façades](https://www.zweiseil.at/en/careers/masonry-rendering-and-facades/) — Grok Bot; last reported 2026-11-11
 - [Industrial rope access technician – metalwork & installation](https://www.zweiseil.at/en/careers/metalwork-and-installation/) — Grok Bot; last reported 2026-11-11
@@ -137,7 +137,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Rope technician / touwtechnieker](https://cri-ropeaccess.com/pages/en/vacature.html) — ChatGPT / Claude / Grok Bot; last reported 2026-10-11
 - [Rope-access technician](https://www.r-am.be/en/vacatures/rope-access-technician) — ChatGPT; last reported 2026-10-04
 - [Scaffolder](https://mpmindustries.eu/job-offer/scaffolder/) — Claude; last reported 2026-09-22
-- [Senior Rope Access Technician (IRATA level 3)](https://www.ymatch.nl/vacatures/senior-rope-acces-technician-irata-level-3/) — Claude; last reported 2026-08-26
+- [Senior Rope Access Technician (IRATA level 3)](https://www.ymatch.nl/vacatures/senior-rope-acces-technician-irata-level-3/) — Claude / Grok Bot; last reported 2026-12-04
 - [Spécialiste des travaux en hauteur (h/f/x)](https://panorama.actiris.brussels/fr/recherche/specialiste-des-travaux-en-hauteur) — Claude; last reported 2026-08-24
 - [Stellingbouwer (scaffolder)](https://www.devansteigerbouw.be/nl/vacature-stellingbouwer) — Claude; last reported 2026-10-05
 - [Technicien cordiste (aggregator, 2000+ listings)](https://be.jooble.org/emploi-technicien-cordiste) — Claude; last reported 2026-08-29
@@ -190,7 +190,12 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Technicien Cordiste H/F](https://groupena.teamtailor.com/jobs/8695355-technicien-cordiste-h-f) — Grok Bot; last reported 2026-11-26
 
 
-- [Rope Access Technician / Touwtechnieker](https://www.skyworkers.be/jobs/rope-access-technician-touwtechnieker) — Grok Bot; last reported 2026-12-02
+- [Rope Access Technician / Touwtechnieker](https://www.skyworkers.be/jobs/rope-access-technician-touwtechnieker) — Grok Bot; last reported 2026-12-04
+
+
+- [LIJNWERKER/ KLIMMER M/V](https://to.indeed.com/aa9ltwxx7pqb) — Claude; last reported 2026-12-03
+- [Klimmer (regio Blanden)](https://www.vdab.be/vindeenjob/vacatures/74941795/klimmer) — Claude; last reported 2026-12-03
+- [Rigger-monteur](https://www.vdab.be/vindeenjob/vacatures/74770575/rigger-monteur) — Claude; last reported 2026-12-03
 
 ## Country needs review
 
@@ -299,7 +304,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Rope Access NDT Technicians](https://to.indeed.com/aas2vs9gmf46) — Claude; last reported 2026-09-23
 - [Rope Access NDT Technicians (duplicate posting)](https://to.indeed.com/aa49bwsf8zbk) — Claude; last reported 2026-09-23
 - [Rope Access Project Lead](https://rejobs.org/en/renewable-energy-jobs/54111-rope-access-project-lead-esbjerg-denmark-semco-maritime-esbjerg-denmark) — Claude; last reported 2026-10-08
-- [Rope Access Supervisor (IRATA/SPRAT Level 3)](https://rigg-access.com/jobs/rope-access-supervisor-irata-sprat-level-3-inspection-maintenance-installation-copenhagen-denmark/10591) — Claude; last reported 2026-08-06
+- [Rope Access Supervisor (IRATA/SPRAT Level 3)](https://rigg-access.com/jobs/rope-access-supervisor-irata-sprat-level-3-inspection-maintenance-installation-copenhagen-denmark/10591) — Claude; last reported 2026-12-03
 - [Rope Access Technician (ongoing recruitment)](https://rt9.dk/rope-access/?lang=en) — Claude; last reported 2026-08-18
 - [Rope Access Technician / Commercial Climber openings](https://skywork.dk/om-os/job/) — Claude; last reported 2026-08-06
 - [Rope Access Technician for Offshore Project (Denmark)](https://oceancrew.org/vacancies/drilling/technicians/rope-acess-technician-for-offshore-project-denmark_19-03-2025) — Claude; last reported 2026-08-10
@@ -328,7 +333,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 
 - [Lead Blade Repair Technician (Rope Access)](https://rejobs.org/en/renewable-energy-jobs/94282-teknikker-mwd-clobotics-wind-services) — Claude; last reported 2026-11-18
 
-- [Rope Access Blade Repair Technician (country unconfirmed)](https://rejobs.org/en/renewable-energy-jobs/162294-rope-access-blade-repair-technician-flex-wind-europe) — Claude; last reported 2026-11-19
+- [Rope Access Blade Repair Technician (country unconfirmed)](https://rejobs.org/en/renewable-energy-jobs/162294-rope-access-blade-repair-technician-flex-wind-europe) — Claude / Grok Bot; last reported 2026-12-03
 
 - [Rope Access Project Lead](https://www.jobindex.dk/jobannonce/r12498616/rope-access-project-lead) — Claude; last reported 2026-11-23
 - [Rope Access Technician (Grenaa)](https://job-zonen.dk/driftsleder/grenaa/4563241) — Claude; last reported 2026-11-23
@@ -494,7 +499,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Conducteur de travaux – travaux sur cordes H/F](https://candidat.francetravail.fr/offres/recherche/detail/7508385) — Grok Bot; last reported 2026-11-04
 - [Contrôleurs(euses) CND H/F](https://fr.linkedin.com/jobs/view/contr%C3%B4leurs-euses-cnd-h-f-at-mistras-group-inc-3592243907) — Claude; last reported 2026-09-03
 - [Coordinateur Échafaudage H/F](https://www.socotec.fr/poste/coordinateur-echaffaudage-hf-saint-martin-du-manoir-76) — Claude; last reported 2026-08-14
-- [Cordiste](https://candidat.francetravail.fr/offres/recherche/detail/212CPLL) — ChatGPT / Claude; last reported 2026-11-18
+- [Cordiste](https://candidat.francetravail.fr/offres/recherche/detail/212CPLL) — ChatGPT / Claude; last reported 2026-12-03
 - [Cordiste](https://candidat.francetravail.fr/offres/recherche/detail/212CQDM) — ChatGPT; last reported 2026-08-12
 - [Cordiste](https://candidat.francetravail.fr/offres/recherche/detail/212DRXG) — ChatGPT; last reported 2026-08-12
 - [Cordiste](https://candidat.francetravail.fr/offres/recherche/detail/212JFZD) — ChatGPT; last reported 2026-08-12
@@ -518,7 +523,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Cordiste (39) H/F](https://to.indeed.com/aa98bh7t497k) — Claude; last reported 2026-10-03
 - [Cordiste (39) H/F](https://to.indeed.com/aahn4lmnzb2s) — Claude; last reported 2026-10-09
 - [CORDISTE (F/H)](https://to.indeed.com/aa4wym872kfh) — Claude; last reported 2026-10-10
-- [CORDISTE (F/H) - Domaine industriel](https://candidat.francetravail.fr/offres/recherche/detail/3914040) — Claude; last reported 2026-10-25
+- [CORDISTE (F/H) - Domaine industriel](https://candidat.francetravail.fr/offres/recherche/detail/3914040) — Claude; last reported 2026-12-03
 - [CORDISTE (F/H) - Domaine TP](https://to.indeed.com/aavtnbfdgpqc) — Claude; last reported 2026-10-03
 - [CORDISTE (F/H) - Domaine urbain](https://fr.indeed.com/viewjob?jk=a197e7bd73099250) — Claude; last reported 2026-08-11
 - [Cordiste (H/F)](https://actua.fr/offres/emploi/?id=DAK2OO8PP434&title=cordiste-h-f) — ChatGPT; last reported 2026-09-09
@@ -1099,7 +1104,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Technicien Cordiste (H/F)](https://candidat.francetravail.fr/offres/recherche/detail/214VWWV) — Grok Bot; last reported 2026-10-31
 - [Technicien cordiste (maçonnerie)](https://candidat.francetravail.fr/offres/recherche/detail/214RRQK) — Grok Bot; last reported 2026-10-11
 - [Technicien Cordiste (Rennes)](https://offres.emploi-cordiste.fr/listing/technicien-cordiste-h-f-44/) — Grok Bot; last reported 2026-10-11
-- [Technicien Cordiste - Éolien (H/F)](https://candidat.francetravail.fr/offres/recherche/detail/209GSZD) — Claude; last reported 2026-08-10
+- [Technicien Cordiste - Éolien (H/F)](https://candidat.francetravail.fr/offres/recherche/detail/209GSZD) — Claude; last reported 2026-12-03
 - [Technicien Cordiste Bâtiment](https://candidat.francetravail.fr/offres/recherche/detail/214DTFB) — Grok Bot; last reported 2026-10-11
 - [Technicien Cordiste Chargé d'Inspection (H/F)](https://www.emploi-environnement.com/offre/apave-technicien-cordiste-charge-inspection-hf-217792.html) — Claude; last reported 2026-09-07
 - [Technicien cordiste CQP2 (H/F)](https://www.accedif.fr/offre-emploi-technicien-cordiste-cqp2-hf) — Claude; last reported 2026-08-15
@@ -1448,8 +1453,8 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 
 - [Cordiste Urbain H/F 13](https://candidat.francetravail.fr/offres/recherche/detail/6064171) — Claude; last reported 2026-11-03
 - [Cordiste Urbain Nantes H/F 44](https://candidat.francetravail.fr/offres/recherche/detail/5674658) — Claude; last reported 2026-11-18
-- [Chef d'équipe cordiste](https://www.hellowork.com/fr-fr/emplois/85088597.html) — Grok Bot; last reported 2026-11-04
-- [Cordiste CQP1 – nuclear site](https://www.hellowork.com/fr-fr/emplois/85093184.html) — Grok Bot; last reported 2026-11-04
+- [Chef d'équipe cordiste](https://www.hellowork.com/fr-fr/emplois/85088597.html) — Grok Bot; last reported 2026-12-04
+- [Cordiste CQP1 – nuclear site](https://www.hellowork.com/fr-fr/emplois/85093184.html) — Grok Bot; last reported 2026-12-04
 - [Technicien cordiste H/F](https://to.indeed.com/aakycwz7m6kf) — Claude; last reported 2026-11-04
 - [Ouvrier cordiste travaux publics](https://www.hellowork.com/fr-fr/emplois/83031066.html) — Grok Bot; last reported 2026-11-05
 - [Chef / Cheffe d'équipe cordiste](https://candidat.francetravail.fr/offres/recherche/detail/216BBFM) — Grok Bot; last reported 2026-11-05
@@ -1554,7 +1559,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 
 - [Cordiste (H/F) CDI – Volvic](https://symbiose-emploi.com/offres/cordiste-h-f-216nxxt) — Grok Bot; last reported 2026-11-25
 - [Cordiste CDI – Passy](https://www.hellowork.com/fr-fr/emplois/83485499.html) — Grok Bot; last reported 2026-11-25
-- [Cordiste du bâtiment CDI 35h – Saint-Ouen-l'Aumône](https://www.hellowork.com/fr-fr/emplois/85396432.html) — Grok Bot; last reported 2026-12-02
+- [Cordiste du bâtiment CDI 35h – Saint-Ouen-l'Aumône](https://www.hellowork.com/fr-fr/emplois/85396432.html) — Grok Bot; last reported 2026-12-04
 
 
 - [Cordiste (H/F)](https://to.indeed.com/aa4fbvpkhdy9) — Claude; last reported 2026-11-24
@@ -1590,7 +1595,56 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Cordiste intérim Laneuvelotte (54)](https://www.hellowork.com/fr-fr/emplois/85794555.html) — Grok Bot; last reported 2026-11-30
 
 
-- [Chef d’Équipe Cordiste (H/F)](https://www.offredemploi.fr/offre/cordiste-h-f-oceane-interim-paris-90c732) — Grok Bot; last reported 2026-12-01
+- [Chef d’Équipe Cordiste (H/F)](https://www.offredemploi.fr/offre/cordiste-h-f-oceane-interim-paris-90c732) — Grok Bot; last reported 2026-12-04
+
+
+- [Cordiste H/F/X](https://to.indeed.com/aar8mcsw67cp) — Claude; last reported 2026-12-02
+- [TECHNICIEN CORDISTE INDUSTRIEL (H/F)](https://candidat.francetravail.fr/offres/recherche/detail/205HLQT) — Claude; last reported 2026-12-03
+- [Cordiste TP (Le Beausset)](https://www.hellowork.com/fr-fr/emplois/83200306.html) — Grok Bot; last reported 2026-12-04
+- [Cordiste (Clermont-Ferrand)](https://www.hellowork.com/fr-fr/emplois/85558661.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Nice)](https://www.hellowork.com/fr-fr/emplois/85560933.html) — Grok Bot; last reported 2026-12-03
+- [Cordistes (Saint-Nazaire)](https://www.hellowork.com/fr-fr/emplois/85677279.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Strasbourg)](https://www.hellowork.com/fr-fr/emplois/85698994.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Le Havre)](https://www.hellowork.com/fr-fr/emplois/85732731.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Rennes)](https://www.hellowork.com/fr-fr/emplois/85732794.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Montpellier)](https://www.hellowork.com/fr-fr/emplois/85736028.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Nîmes)](https://www.hellowork.com/fr-fr/emplois/85742290.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Fréjus)](https://www.hellowork.com/fr-fr/emplois/85757312.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Basse-Terre)](https://www.hellowork.com/fr-fr/emplois/85757622.html) — Grok Bot; last reported 2026-12-03
+- [Cordistes Strasbourg (Strasbourg)](https://www.hellowork.com/fr-fr/emplois/85845967.html) — Grok Bot; last reported 2026-12-03
+- [Cordistes Marseille (Marseille)](https://www.hellowork.com/fr-fr/emplois/85845990.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Urbain (Toulouse)](https://www.hellowork.com/fr-fr/emplois/85906020.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Urbain (Cannes)](https://www.hellowork.com/fr-fr/emplois/85912245.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Urbain (Solliès-Ville)](https://www.hellowork.com/fr-fr/emplois/85937306.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Urbain (Nice)](https://www.hellowork.com/fr-fr/emplois/85937347.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste TP (Tours)](https://www.hellowork.com/fr-fr/emplois/85978263.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Brix)](https://www.hellowork.com/fr-fr/emplois/85992419.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Saint-Nazaire)](https://www.hellowork.com/fr-fr/emplois/85992430.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Rennes)](https://www.hellowork.com/fr-fr/emplois/85992449.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Saint-Brieuc)](https://www.hellowork.com/fr-fr/emplois/85992478.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Saint-Fons)](https://www.hellowork.com/fr-fr/emplois/86008097.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Pierrelatte)](https://www.hellowork.com/fr-fr/emplois/86008315.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Industrie (Toulouse)](https://www.hellowork.com/fr-fr/emplois/86041060.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Couvreur (Paris)](https://www.hellowork.com/fr-fr/emplois/86041065.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Urbain (Toulon)](https://www.hellowork.com/fr-fr/emplois/86041079.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Urbain (Toulouse)](https://www.hellowork.com/fr-fr/emplois/86041081.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Urbain (Marseille)](https://www.hellowork.com/fr-fr/emplois/86041086.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Urbain (Bordeaux)](https://www.hellowork.com/fr-fr/emplois/86041089.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Urbain (Paris)](https://www.hellowork.com/fr-fr/emplois/86041097.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Couvreur (Marseille)](https://www.hellowork.com/fr-fr/emplois/86041100.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Industrie (Fos-sur-Mer)](https://www.hellowork.com/fr-fr/emplois/86041109.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste Urbain (Nice)](https://www.hellowork.com/fr-fr/emplois/86041114.html) — Grok Bot; last reported 2026-12-03
+- [Ouvrier Cordiste (Éguilles)](https://www.hellowork.com/fr-fr/emplois/86042925.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste (Limonest)](https://www.hellowork.com/fr-fr/emplois/86075037.html) — Grok Bot; last reported 2026-12-03
+- [Cordiste H/F (Nice)](https://www.temporis-franchise.fr/offres-emploi/cordiste-hf-9934686506) — Grok Bot; last reported 2026-12-04
+- [Cordiste H/F (Lyon)](https://www.hellowork.com/fr-fr/emplois/85662534.html) — Grok Bot; last reported 2026-12-04
+- [Cordiste H/F (Lille)](https://www.hellowork.com/fr-fr/emplois/85680477.html) — Grok Bot; last reported 2026-12-04
+- [Cordiste H/F (Le Mans)](https://www.hellowork.com/fr-fr/emplois/85732600.html) — Grok Bot; last reported 2026-12-04
+- [Cordiste H/F (Saint-Sulpice-et-Cameyrac)](https://www.hellowork.com/fr-fr/emplois/86125359.html) — Grok Bot; last reported 2026-12-04
+- [Cordiste H/F (Antibes)](https://www.hellowork.com/fr-fr/emplois/86129306.html) — Grok Bot; last reported 2026-12-04
+- [Cordiste H/F (Craponne-sur-Arzon)](https://www.hellowork.com/fr-fr/emplois/86140198.html) — Grok Bot; last reported 2026-12-04
+- [Ouvrier Cordiste H/F (Marseille)](https://www.hellowork.com/fr-fr/emplois/86154954.html) — Grok Bot; last reported 2026-12-04
+- [Cordiste (Toulouse)](https://www.hellowork.com/fr-fr/emplois/80953125.html) — Grok Bot; last reported 2026-12-04
 
 ## Germany
 
@@ -1688,7 +1742,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Industriekletterer](https://to.indeed.com/aatgz44thkbr) — Claude; last reported 2026-08-24
 - [Industriekletterer](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002776213-S) — ChatGPT / Claude / Grok Bot; last reported 2026-10-15
 - [Industriekletterer](https://www.seilkraft.de/karriere/stellenangebote/) — Claude; last reported 2026-08-09
-- [Industriekletterer (all genders) Rotorblattreparaturen](https://jobs.rts-wind.de/stellenangebote/Industriekletterer-all-genders-Rotorblattreparaturen-Erfurt-RTS-Wind-AG--505039825) — Claude / Grok Bot; last reported 2026-12-02
+- [Industriekletterer (all genders) Rotorblattreparaturen](https://jobs.rts-wind.de/stellenangebote/Industriekletterer-all-genders-Rotorblattreparaturen-Erfurt-RTS-Wind-AG--505039825) — Claude / Grok Bot; last reported 2026-12-03
 - [Industriekletterer (all genders) Rotorblattreparaturen](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000989527-S) — Claude; last reported 2026-10-13
 - [Industriekletterer (all genders) – Rotorblattreparaturen](https://jobs.rts-wind.de/stellenangebote/Industriekletterer-all-genders-Rotorblattreparaturen-Magdeburg-RTS-Wind-AG--426861643) — Claude; last reported 2026-09-18
 - [Industriekletterer (d/m/w) Quereinsteiger (Top Gehalt)](https://de.linkedin.com/jobs/view/industriekletterer-d-m-w-quereinsteiger-top-gehalt-at-frielingsdorf-nord-gmbh-4024974574) — Claude; last reported 2026-08-26
@@ -1742,7 +1796,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Industriekletterer / Höhenarbeiter (m/w/d) München](https://to.indeed.com/aathmz8k9gfw) — Claude; last reported 2026-08-19
 - [Industriekletterer / Höhenarbeiter – FISAT/IRATA Level 1 oder 2 (w/m/d)](https://kaefer-industrie.com/karriere/stellenangebote/4402-industriekletterer-hoehenarbeiter-fisat-irata-level-1-oder-2-w-m-d-bremen/) — Claude; last reported 2026-08-07
 - [Industriekletterer / Höhenarbeiter – Industriereinigung](https://hire.wisag.de/10696520/leipzig-industriekletterer) — ChatGPT; last reported 2026-09-26
-- [Industriekletterer / Höhenarbeiter – Industriereinigung (2 posts)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003809419-S) — Claude / Grok Bot; last reported 2026-11-28
+- [Industriekletterer / Höhenarbeiter – Industriereinigung (2 posts)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003809419-S) — Claude / Grok Bot; last reported 2026-12-02
 - [Industriekletterer / Quereinsteiger aus dem Handwerk](https://to.indeed.com/aakclzgkmjkc) — Claude; last reported 2026-08-14
 - [Industriekletterer / Quereinsteiger aus dem Handwerk](https://to.indeed.com/aat2s7cw7bhm) — Claude; last reported 2026-08-27
 - [Industriekletterer / Quereinsteiger aus dem Handwerk (m/w/d)](https://to.indeed.com/aa74xhtfmhl7) — Claude; last reported 2026-08-31
@@ -1776,7 +1830,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Industriekletterer Rotorblatt (m/w/d) On- & Offshore](https://www.stepstone.de/stellenangebote--Industriekletterer-Rotorblatt-m-w-d-On-Offshore-Regensburg-Vertec-Solutions-GmbH--12405756-inline.html) — Claude; last reported 2026-11-11
 - [Industriekletterer Rotorblatt (m/w/d) On- & Offshore](https://www.stepstone.de/stellenangebote--Industriekletterer-Rotorblatt-m-w-d-On-Offshore-Zehdenick-Vertec-Solutions-GmbH--12405754-inline.html) — Claude; last reported 2026-11-24
 - [Industriekletterer Rotorblatt Level 1–3 Seil & Bühne](https://www.stepstone.de/jobs/industriekletterer) — ChatGPT; last reported 2026-08-12
-- [Industriekletterer Rotorblatt mittels Seilzugangstechnik (m/w/d)](https://spie.de/karriere/stellenangebote/Industriekletterer-Rotorblatt-mittels-Seilzugangstechnik-m-w-d-2025-1425) — Claude / Grok Bot; last reported 2026-11-25
+- [Industriekletterer Rotorblatt mittels Seilzugangstechnik (m/w/d)](https://spie.de/karriere/stellenangebote/Industriekletterer-Rotorblatt-mittels-Seilzugangstechnik-m-w-d-2025-1425) — Claude / Grok Bot; last reported 2026-12-04
 - [Industriekletterer Rotorblatt mittels Seilzugangstechnik (m/w/d)](https://talents.studysmarter.de/companies/spie-wind/industriekletterer-rotorblatt-mittels-seilzugangstechnik-m-w-d-2321940/) — Claude; last reported 2026-10-04
 - [Industriekletterer Rotorblatt mittels Seilzugangstechnik (m/w/d)](https://www.jobsfuerniedersachsen.de/job/industriekletterer-rotorblatt-mittels-seilzugangstechnik-m-w-d-12234320) — Claude; last reported 2026-08-15
 - [Industriekletterer Rotorblattreparaturen](https://jobs.rts-wind.de/stellenangebote/Industriekletterer-all-genders-Rotorblattreparaturen-Frankfurt-am-Main-RTS-Wind-AG--602761253) — Claude; last reported 2026-10-02
@@ -1954,7 +2008,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Wind Turbine Blade Service Technician – Blade Access Platform](https://to.indeed.com/aa7m2p98rknk) — Claude; last reported 2026-08-27
 - [Wind Turbine Rope Access Technician](https://www.pracuj.pl/praca/wind-turbine-rope-access-technician-germany,oferta,8344448) — Claude; last reported 2026-08-14
 - [Wind Turbine Rope Access Technician – Rotor Blades](https://to.indeed.com/aag9qzzwy8ml) — Claude; last reported 2026-08-27
-- [Wind Turbine Rope Access Technician – Rotor Blades (2026-1495)](https://spie.de/karriere/stellenangebote/Wind-Turbine-Rope-Access-Technician--Rotor-Blades-m-f-d-2026-1495) — ChatGPT / Grok Bot; last reported 2026-11-29
+- [Wind Turbine Rope Access Technician – Rotor Blades (2026-1495)](https://spie.de/karriere/stellenangebote/Wind-Turbine-Rope-Access-Technician--Rotor-Blades-m-f-d-2026-1495) — ChatGPT / Grok Bot; last reported 2026-12-04
 - [Wind Turbine Rope Access Technician – Rotor Blades (m/f/d)](https://spie.dvinci-hr.com/de/jobs/52216/wind-turbine-rope-access-technician-rotor-blades-mfd) — Claude; last reported 2026-11-14
 - [Wind Turbine Rope Access Technician – Rotor Blades (m/f/d)](https://to.indeed.com/aa9wh2tgspzp) — Claude; last reported 2026-09-01
 - [Wind Turbine Rope Access Technician – Rotor Blades (m/f/d)](https://to.indeed.com/aajvbtn8dzkg) — Claude; last reported 2026-09-06
@@ -2048,13 +2102,18 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 
 
 - [Blade Repair Technician (Bremen), IRATA L1-2, 10 on / 4 off](https://gpsolution.app/job/50e425cf-48f3-4c99-a45e-866702c4677b-blade-repair-technician) — Grok Bot; last reported 2026-12-01
-- [Blade Repair Team Lead (Bremen), IRATA L3 + Vestas certs](https://cowstail.app/jobs/jrdqvfp4xb) — Grok Bot; last reported 2026-12-02
+- [Blade Repair Team Lead (Bremen), IRATA L3 + Vestas certs](https://cowstail.app/jobs/jrdqvfp4xb) — Grok Bot; last reported 2026-12-04
 
 
 - [Industriekletterer Elektrotechnik (m/w/d)](https://jobs.stadler-schaaf.de/Industriekletterer-Elektrotechnik-mwd-de-j381.html) — ChatGPT; last reported 2026-12-01
 
 
-- [Industriekletterer (m/w/d) Rotorblattreparaturen](https://jobs.rts-wind.de/stellenangebote/Industriekletterer-m-w-d-Rotorblattreparaturen-Duisburg-RTS-Wind-AG--474279149) — Grok Bot; last reported 2026-12-02
+- [Industriekletterer (m/w/d) Rotorblattreparaturen](https://jobs.rts-wind.de/stellenangebote/Industriekletterer-m-w-d-Rotorblattreparaturen-Duisburg-RTS-Wind-AG--474279149) — Grok Bot; last reported 2026-12-03
+
+
+- [Industriekletterer / Höhenarbeiter (m/w/d) FISAT / IRATA Level 3 bei 3KER RAS GROUP](https://to.indeed.com/aa4g846y977c) — Claude; last reported 2026-12-03
+- [Servicetechniker (m/w/d) / Seilzugtechniker Windkraft, bundesweit](https://arbeitsagentur.de/jobsuche/jobdetail/13125-13883141-S) — Claude; last reported 2026-12-03
+- [Seilzugangstechniker (m/w/d) Rotorblattservice, Region Bremen](https://jobs.deutsche-windtechnik.com/jobs/67951452/Seilzugangstechniker-m-w-d-f%C3%BCr-den-Rotorblattservice-an-Windenergieanlagen/) — Grok Bot; last reported 2026-12-04
 
 ## Iceland
 
@@ -2464,11 +2523,14 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 
 - [Operaio in altezza (rope work after training), San Giovanni Teatino](https://offerte.trovolavoro.com/it/careers/jobad/1497599-operaio-in-altezza-san-giovanni-teatino) — Grok Bot; last reported 2026-11-30
 - [Operatore/trice su fune (Roma Tiburtina)](https://roma.bakeca.it/dettaglio/operai-produzione-qualita/operatoretrice-su-fune-z46g301088146) — Grok Bot; last reported 2026-11-30
-- [Operaio lavorazioni in quota (Roma Tiburtina)](https://www.lavoratorio.it/annuncio-lavoro/operaio-lavorazioni-in-quota-roma/22128784.html) — Grok Bot; last reported 2026-12-02
+- [Operaio lavorazioni in quota (Roma Tiburtina)](https://www.lavoratorio.it/annuncio-lavoro/operaio-lavorazioni-in-quota-roma/22128784.html) — Grok Bot; last reported 2026-12-04
 - [Muratori su fune con esperienza (Padova)](https://jobmonster.it/it/jobs/muratori-su-fune-con-esperienza---padova-padova-285704/) — Grok Bot; last reported 2026-12-02
 
 
 - [Operatore/trice su fune](https://www.lavoropiu.it/offerta/operatore-trice-su-fune-103707) — ChatGPT; last reported 2026-12-02
+
+
+- [MANUTENTORE - OPERATORE IN FUNE](https://to.indeed.com/aafvk99ymnfq) — Claude; last reported 2026-12-03
 
 ## Latvia
 
@@ -2516,6 +2578,9 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Cordiste Industrie Urbain (H/F)](https://www.arhis.lu/qui-sommes-nous/offre-emploi/10405) — ChatGPT; last reported 2026-11-10
 
 - [Cordiste - Luxembourg H/F](https://www.work-place.lu/offres/cordiste-luxembourg-h-f-2) — ChatGPT; last reported 2026-11-14
+
+- [Cordiste Industrie Urbain (H/F)](https://www.arhis.lu/fr/offre-emploi/10503) — ChatGPT; last reported 2026-12-04
+
 ## Monaco
 
 - [Chef d'équipe Cordiste H/F (Monaco)](https://groupena.teamtailor.com/jobs/8529410-chef-d-equipe-cordiste-h-f) — Grok Bot; last reported 2026-11-14
@@ -2532,7 +2597,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Advanced Blade Repair Technician for LM Project](https://to.indeed.com/aavpp47hgmsc) — Claude; last reported 2026-10-05
 - [Aerones — Rope Access Technician (Europe multi-country)](https://aerones.com/de/unternehmen-2/karrieren/) — Grok Bot; last reported 2026-09-16
 - [Allrig Group – Careers / Rope Access Technician](https://allriggroup.com/en/careers/rope-access-technician/) — Claude; last reported 2026-08-13
-- [Blade D Technicians](https://jobs.swire-re.com/o/blade-d-technicians) — ChatGPT / Grok Bot; last reported 2026-11-26
+- [Blade D Technicians](https://jobs.swire-re.com/o/blade-d-technicians) — ChatGPT / Grok Bot; last reported 2026-12-04
 - [Blade Repair Technician – Europe](https://fi.indeed.com/viewjob?jk=30181d7d57c15890) — ChatGPT; last reported 2026-08-12
 - [Blade Repair Technicians – 2026](https://to.indeed.com/aad9n8xdgk9g) — Claude; last reported 2026-10-05
 - [Blade Repair Technicians – Project L167](https://techcareer.muehlhan.com/jobs/u-8dd4f9cb-f35a-466b-b0b8-7c536dce1250) — ChatGPT; last reported 2026-08-12
@@ -2585,12 +2650,12 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Blade Repair Technician with IRATA Level 3](https://career.muehlhan.com/jobs/8551836-blade-repair-technician-with-irata-level-3) — Grok Bot; last reported 2026-10-27
 - [Rope Access Technicians – offshore wind](https://oceancrew.org/vacancies/drilling/technicians/rope-access-technicians-for-offshore-project_02-11-2026) — Grok Bot; last reported 2026-11-08
 
-- [Rope Access & Wind Turbine Technicians](https://www.rigg-access.com/jobs/rope-access-wind-turbine-technicians-needed-in-united-kingdom-netherlands-and-denmark/10616) — Claude; last reported 2026-11-12
+- [Rope Access & Wind Turbine Technicians](https://www.rigg-access.com/jobs/rope-access-wind-turbine-technicians-needed-in-united-kingdom-netherlands-and-denmark/10616) — Claude; last reported 2026-12-03
 
 - [Rotor Blade Technician (Rope Access)](https://www.rts-wind.com/careers/rotor-blade-technician-rope-access/) — Grok Bot; last reported 2026-11-25
 
 
-- [L3 Rope Access Offshore V248 (UK / Norway)](https://cowstail.app/jobs/auvr7y2g8m) — Grok Bot; last reported 2026-12-02
+- [L3 Rope Access Offshore V248 (UK / Norway)](https://cowstail.app/jobs/auvr7y2g8m) — Grok Bot; last reported 2026-12-04
 
 
 - [Rope Access Specialist](https://gridinta.eu/careers/rope-access-specialist/) — Claude; last reported 2026-11-30
@@ -2678,12 +2743,12 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Rope Access Technician](https://fenderbv.com/vacancies/rope-access-technician/) — Claude / Grok Bot; last reported 2026-11-30
 - [Rope Access Technician](https://fenderbv.nl/vacatures/rope-access-technician/) — ChatGPT / Claude; last reported 2026-10-04
 - [Rope Access Technician](https://heightspecialists.com/vacatures/rope-access-technician/) — Claude; last reported 2026-08-05
-- [Rope Access Technician](https://jobs.bilfinger.com/job/Rotterdam-Rope-Access-Technician-ZH-3082KV/1006540301/) — ChatGPT / Claude / Grok Bot / Grok Search; last reported 2026-12-02
+- [Rope Access Technician](https://jobs.bilfinger.com/job/Rotterdam-Rope-Access-Technician-ZH-3082KV/1006540301/) — ChatGPT / Claude / Grok Bot / Grok Search; last reported 2026-12-04
 - [Rope Access Technician](https://nl.indeed.com/vacature-bekijken?jk=03e33bfd98ffe5f7) — Claude; last reported 2026-08-28
 - [Rope Access Technician](https://www.bluestreamoffshore.com/en/your-career/vacancies/rope-access-technician/) — Claude; last reported 2026-11-18
 - [Rope Access Technician](https://www.bluestreamoffshore.com/nl/jouw-carriere/vacatures/rope-access-technician/) — Claude; last reported 2026-09-01
 - [Rope Access Technician (IRATA 1)](https://bnl-altradservices.easycruit.com/vacancy/3135555/231567?iso=nl) — Claude; last reported 2026-08-10
-- [Rope Access Technician (IRATA 1)](https://bnlaltradservices.recruitee.com/o/rope-access-technician-irata-1-4?lang=en) — Claude; last reported 2026-11-23
+- [Rope Access Technician (IRATA 1)](https://bnlaltradservices.recruitee.com/o/rope-access-technician-irata-1-4?lang=en) — Claude; last reported 2026-12-03
 - [Rope Access Technician (IRATA 1)](https://www.werkzoeken.nl/vacature/15404489-rope-access-technician-irata-1/) — Claude; last reported 2026-08-11
 - [Rope Access Technician (Offshore Wind)](https://www.utmconsultants.com/jobs/rope-access-technician/) — Claude; last reported 2026-11-03
 - [Rope Access Technician (profession page)](https://www.bilfinger.com/en/nl/careers/professions/rope-access-technician/) — Claude; last reported 2026-09-22
@@ -2735,7 +2800,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 
 - [Rope Access Technician](https://marktpro.nl/en/jobs/rope-access-technician-den-haag-techniek-den-haag-temporary-techniek-83) — ChatGPT; last reported 2026-11-08
 
-- [Rope Access Supervisor (IRATA 3)](https://bnlaltradservices.recruitee.com/o/rope-access-supervisor-irata-3-15?lang=en) — Claude; last reported 2026-11-18
+- [Rope Access Supervisor (IRATA 3)](https://bnlaltradservices.recruitee.com/o/rope-access-supervisor-irata-3-15?lang=en) — Claude; last reported 2026-12-03
 - [Rope Access Supervisor (IRATA 3)](https://bnlaltradservices.recruitee.com/o/rope-access-supervisor-irata-3?lang=en) — Claude; last reported 2026-11-18
 - [Uitvoerder Rope Access](https://bnlaltradservices.recruitee.com/o/uitvoerder-rope-access-9?lang=en) — Claude; last reported 2026-11-14
 - [Werkvoorbereider / Project Planner Rope Access](https://bnlaltradservices.recruitee.com/o/werkvoorbereider-rope-access-3?lang=en) — Claude; last reported 2026-11-14
@@ -2748,13 +2813,13 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Uitvoerder Rope Access](https://bnlaltradservices.recruitee.com/o/uitvoerder-rope-access-11?lang=en) — Claude; last reported 2026-11-19
 - [NDO Specialist Offshore](https://4dayweek.io/job/ndo-specialist-offshore-at-applus-ef298a1b) — Claude; last reported 2026-11-18
 
-- [Rope Access Supervisor IRATA 3 (req 21)](https://bnlaltradservices.recruitee.com/o/rope-access-supervisor-irata-3-21?lang=en) — Claude; last reported 2026-11-19
+- [Rope Access Supervisor IRATA 3 (req 21)](https://bnlaltradservices.recruitee.com/o/rope-access-supervisor-irata-3-21?lang=en) — Claude; last reported 2026-12-03
 - [Rope Access Supervisor IRATA 3 (req 19/20 variant)](https://bnlaltradservices.recruitee.com/l/en/o/rope-access-supervisor-irata-3-19/c/new) — Claude; last reported 2026-11-19
 
 - [Rope Access Supervisor (IRATA 3), Drachten](https://bnlaltradservices.recruitee.com/o/rope-access-supervisor-irata-3-18?lang=en) — Claude; last reported 2026-11-23
 
 
-- [IRATA Rope Access Electrician (Amsterdam, jack-up vessel in port)](https://cowstail.app/jobs/tfw2ewvmgd) — Grok Bot; last reported 2026-11-30
+- [IRATA Rope Access Electrician (Amsterdam, jack-up vessel in port)](https://cowstail.app/jobs/tfw2ewvmgd) — Grok Bot; last reported 2026-12-04
 - [IRATA Rope Access Welder (Rotterdam, 2 night shifts 13-14 Dec)](https://cowstail.app/jobs/nd6fwexqdh) — Grok Bot; last reported 2026-11-30
 
 ## Norway
@@ -2887,7 +2952,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Tilkomsttekniker mekaniker (3 positions)](https://www.finn.no/job/ad/477579644) — Grok Bot; last reported 2026-10-29
 - [Tilkomsttekniker nivå 1-2-3](https://www.finn.no/407675117) — Claude; last reported 2026-08-09
 - [Tilkomsttekniker nivå 1-2-3-Sikringsleder](https://karriere.no/jobb/tilkomsttekniker-niva-1-2-3-sl-4872379) — Claude; last reported 2026-08-10
-- [Tilkomsttekniker nivå 1-2-3-Sikringsleder](https://www.finn.no/427364294) — Claude; last reported 2026-11-23
+- [Tilkomsttekniker nivå 1-2-3-Sikringsleder](https://www.finn.no/427364294) — Claude; last reported 2026-12-03
 - [Tilkomsttekniker nivå 1-2-3-SL](https://jobbsafari.no/jobb/tilkomsttekniker-niva-1-2-3-224771) — Claude; last reported 2026-08-10
 - [Tilkomsttekniker nivå 1-2-3-SL](https://www.finn.no/job/ad/321281523) — Claude; last reported 2026-11-23
 - [Tilkomsttekniker nivå 1-2-3-SL](https://www.finn.no/job/fulltime/ad.html?finnkode=315263620) — Claude; last reported 2026-08-10
@@ -2922,7 +2987,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Tilkomstteknikere søkes](https://www.finn.no/job/ad/452673357) — Claude; last reported 2026-10-02
 - [Tilkomstteknikk alle nivåer](https://www.finn.no/job/ad/430027220) — Claude; last reported 2026-08-21
 - [Tilkomstteknikker nivå 2-3](https://jobs.bilfinger.com/job/Stavanger-Tilkomstteknikker-niv%C3%A5-2-3-11-4033/765293101/) — Claude; last reported 2026-08-08
-- [Tilkomstteknikker på nivå 1 til 3](https://job.mojob.io/9587) — Claude / Grok Bot; last reported 2026-11-27
+- [Tilkomstteknikker på nivå 1 til 3](https://job.mojob.io/9587) — Claude / Grok Bot; last reported 2026-12-04
 - [Tilkomttekniker nivå 1](https://karrierestart.no/ledig-stilling/1152319) — Claude; last reported 2026-09-03
 - [Treklatrer / Arborist](https://karrierestart.no/ledig-stilling/1102358) — Claude; last reported 2026-08-11
 - [Undervisning på arboristutdanning (teaching post)](https://www.finn.no/job/ad/459092845) — Claude; last reported 2026-08-12
@@ -2953,7 +3018,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Alpinista przemysłowy - serwis sprzątający](https://www.pracuj.pl/praca/alpinista-przemyslowy-serwis-sprzatajacy-warszawa,oferta,1002477710) — Claude; last reported 2026-09-11
 - [Alpinista przemysłowy - serwis sprzątający](https://www.pracuj.pl/praca/alpinista-przemyslowy-serwis-sprzatajacy-warszawa,oferta,1003211313) — Claude; last reported 2026-09-14
 - [Alpinista przemysłowy - technik dostępu linowego](https://alpin-group.pro/Praca/) — Claude; last reported 2026-09-10
-- [Alpinista przemysłowy / open hire](https://teton.pl/kariera/) — Grok Bot; last reported 2026-10-11
+- [Alpinista przemysłowy / open hire](https://teton.pl/kariera/) — Grok Bot; last reported 2026-12-03
 - [Alpinista przemysłowy / praca na wysokości](https://www.olx.pl/oferta/praca/alpinista-przemyslowy-praca-na-wysokosci-zatrudnie-CID4-ID1cuBQC.html) — Grok Bot; last reported 2026-10-15
 - [Alpinista przemysłowy / pracownik wysokościowy](https://www.olx.pl/oferta/praca/alpinista-przemyslowy-prace-wysokosciowe-dniowka-od-700zl-CID4-ID17k3JS.html) — Grok Bot; last reported 2026-10-11
 - [Alpinista Przemysłowy – monter słupów wysokiego napięcia](https://www.pracuj.pl/praca/alpinista%20przemys%C5%82owy%3Bkw) — ChatGPT; last reported 2026-09-11
@@ -2992,6 +3057,9 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 
 
 - [Blade Repair Support Technician (Poznań)](https://gpsolution.app/job/661af5f0-fb77-492b-a6de-176288269a91-blade-repair-technician) — Grok Bot; last reported 2026-12-01
+
+
+- [Technik dostępu linowego, Sekcja Wysokościowa (Opole)](https://www.pracuj.pl/praca/techniczka-technik-dostepu-linowego-w-sekcji-wysokosciowej-opole-elektrowniana-25,oferta,1005230370) — Grok Bot; last reported 2026-12-04
 
 ## Portugal
 
@@ -3176,7 +3244,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Alpinist utilitar (Alexandria, Teleorman)](https://cauta.ro/locuri-de-munca/anunt/alpinist-utilitar-alexandria-teleorman-3447772) — Grok Bot; last reported 2026-11-28
 
 
-- [Rope Access UT Technicians, IRATA L1+](https://cowstail.app/jobs/ud8t9gtstj) — Grok Bot; last reported 2026-12-02
+- [Rope Access UT Technicians, IRATA L1+](https://cowstail.app/jobs/ud8t9gtstj) — Grok Bot; last reported 2026-12-03
 
 ## Spain
 
@@ -3290,7 +3358,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Oficial en Trabajos Verticales](https://www.infojobs.net/palma-de-mallorca/oficial-trabajos-verticales/of-i054a8dc7324d66a9dcffe97c88943d) — Claude; last reported 2026-08-26
 - [Oficial en trabajos verticales](https://www.infojobs.net/tomino/oficial-trabajos-verticales/of-i2a0c41206d41ae92a1655e08f5a9f1) — Claude; last reported 2026-11-19
 - [Oficial en Trabajos Verticales](https://www.infojobs.net/valencia/oficial-trabajos-verticales/of-i8c3a9a9b9b4775a25ed20c974a55a6?applicationOrigin=search-new&page=1&sortBy=PUBLICATION_DATE) — Claude; last reported 2026-08-31
-- [Oficial en Trabajos Verticales](https://www.infojobs.net/zaragoza/oficial-trabajos-verticales/of-i1600928a4848d6b2f5ce377541e373) — Claude; last reported 2026-11-14
+- [Oficial en Trabajos Verticales](https://www.infojobs.net/zaragoza/oficial-trabajos-verticales/of-i1600928a4848d6b2f5ce377541e373) — Claude; last reported 2026-12-03
 - [Oficial montador de andamios](https://to.indeed.com/aafrq94rzcsw) — Claude; last reported 2026-08-25
 - [Oficial montador de andamios](https://to.indeed.com/aahv6qhkyg6h) — Claude; last reported 2026-08-23
 - [Oficial montador de andamios](https://to.indeed.com/aanfyjxnlysz) — Claude; last reported 2026-10-02
@@ -3418,8 +3486,8 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Técnico/a de Trabajos Verticales para proyecto estable en construcción en Lleida](https://ttrinternational.com/ofertas-de-empleo/oferta-empleo-trabajos-verticales-construccion/) — ChatGPT / Grok Bot / Grok Search; last reported 2026-09-24
 - [Técnico/a en trabajos verticales](https://feinaactiva.gencat.cat/es/search/offers/detail/FA92325782) — ChatGPT; last reported 2026-10-01
 - [Técnico/a en trabajos verticales](https://www.infojobs.net/nava/tecnico-trabajos-verticales/of-ifd8828366a482e8bc144808c4e4e96) — Claude; last reported 2026-11-19
-- [Técnico/a en trabajos verticales](https://www.infojobs.net/ripollet/tecnico-trabajos-verticales/of-i5ccf6b5eb54ae7987c896d64f39e3a) — Claude; last reported 2026-11-18
-- [Técnico/a en trabajos verticales](https://www.infojobs.net/zaragoza/tecnico-trabajos-verticales/of-i7ebc50f1164c18860d070e314258f8) — Claude; last reported 2026-11-14
+- [Técnico/a en trabajos verticales](https://www.infojobs.net/ripollet/tecnico-trabajos-verticales/of-i5ccf6b5eb54ae7987c896d64f39e3a) — Claude; last reported 2026-12-03
+- [Técnico/a en trabajos verticales](https://www.infojobs.net/zaragoza/tecnico-trabajos-verticales/of-i7ebc50f1164c18860d070e314258f8) — Claude; last reported 2026-12-03
 - [Técnico/a en trabajos verticales](https://www.infojobs.net/zaragoza/tecnico-trabajos-verticales/of-ie3c0eb00f2484e9684b336338cc48e) — Claude; last reported 2026-10-06
 - [Técnico/a en trabajos verticales / alpinista (mantenimiento)](https://to.indeed.com/aa4rb9nghpkm) — Claude; last reported 2026-08-20
 - [Técnico/a en trabajos verticales / alpinista (mantenimiento)](https://to.indeed.com/aa6tkqb27yz2) — Claude; last reported 2026-08-25
@@ -3467,7 +3535,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Verticales](https://jobtoday.com/es/trabajo/verticales-0mngKk?locale=es) — Claude; last reported 2026-09-19
 - [VERTIKALIA TRABAJOS VERTICALES SL](https://www.infojobs.net/vertikalia-trabajos-verticales-sl/em-i98555251555048866982840016054327111909/ofertas) — Claude; last reported 2026-08-13
 - [YESEROS/AS](https://to.indeed.com/aankdpfhq6nb) — Claude; last reported 2026-08-23
-- [Albañil en trabajos verticales en Barcelona](https://www.anetva.org/oferta-de-empleo/albanil-en-trabajos-verticales-en-barcelona/) — Claude; last reported 2026-11-28
+- [Albañil en trabajos verticales en Barcelona](https://www.anetva.org/oferta-de-empleo/albanil-en-trabajos-verticales-en-barcelona/) — Claude; last reported 2026-12-02
 - [Operario en trabajos verticales](https://www.anetva.org/oferta-de-empleo/operario-en-trabajos-verticales-2/) — Claude; last reported 2026-10-19
 - [Técnico/a IRATA L2](https://tecnorenova.com/ofertas-empleo/tecnico-a-irata-l2/) — ChatGPT / Grok Bot; last reported 2026-10-25
 - [Peón especialista / Oficial de trabajos verticales / albañil](https://www.anetva.org/oferta-de-empleo/peon-especialista-oficial-de-trabajos-verticales-albanil/) — Grok Bot / ChatGPT; last reported 2026-11-05
@@ -3482,14 +3550,14 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Especialista / oficial en trabajos verticales](https://www.infojobs.net/madrid/especialista-trabajos-verticales/of-i8d4fa2699f47588b4d499888fb767e) — Grok Bot; last reported 2026-10-27
 - [Wind Blade Field Service Technician](https://www.eurojobs.com/jobs/35255613/job-35255613) — Grok Bot; last reported 2026-11-02
 - [Oficial de 1ª (para trabajos en alturas)](https://to.indeed.com/aarbfqntll8f) — Claude; last reported 2026-10-27
-- [Albañil en trabajos verticales en Valencia](https://www.anetva.org/oferta-de-empleo/albanil-en-trabajos-verticales-en-valencia/) — Claude; last reported 2026-11-28
+- [Albañil en trabajos verticales en Valencia](https://www.anetva.org/oferta-de-empleo/albanil-en-trabajos-verticales-en-valencia/) — Claude; last reported 2026-12-02
 - [Pintor/a industrial con certificación IRATA](https://ttrinternational.com/ofertas-de-empleo/oferta-trabajo-pintor-industrial-con-certificacion-irata) — Grok Bot; last reported 2026-10-29
 - [Oficial de segunda – façade repair and maintenance](https://www.anetva.org/oferta-de-empleo/oficial-de-segunda-experiencia-en-rehabilitacion-y-mantenimiento-de-fachadas/) — Grok Bot / ChatGPT; last reported 2026-11-05
 
 - [Oficial de segunda trabajos verticales](https://www.anetva.org/oferta-de-empleo/oficial-de-segunda-trabajos-verticales/) — Grok Bot; last reported 2026-10-31
 - [Técnicos en Trabajos Verticales. Sector Gas. Sedes Cataluña, Madrid y Valencia](https://www.anetva.org/oferta-de-empleo/tecnicos-en-trabajos-verticales-sector-gas-sedes-cataluna-madrid-y-valencia/) — Claude; last reported 2026-11-28
 
-- [2 Trabajadores Verticales](https://www.anetva.org/oferta-de-empleo/2-trabajadores-verticales/) — Claude; last reported 2026-11-28
+- [2 Trabajadores Verticales](https://www.anetva.org/oferta-de-empleo/2-trabajadores-verticales/) — Claude; last reported 2026-12-02
 - [Técnicos Verticales con certificación](https://www.anetva.org/oferta-de-empleo/tecnicos-verticales-con-certificacion/) — Claude; last reported 2026-11-08
 - [Operario en Trabajos Verticales](https://www.anetva.org/oferta-de-empleo/operario-en-trabajos-verticales-con-conocimientos-de-albanileria-instalacion-de-canalones-fachadas-lineas-de-vida-etc/) — Claude; last reported 2026-11-27
 
@@ -3499,7 +3567,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Técnicos en Trabajos Verticales](https://www.anetva.org/oferta-de-empleo/tecnicos-en-trabajos-verticales-42/) — Claude; last reported 2026-11-15
 
 - [Facade Conservator](https://kayroma.com/jobs/valencia/spain/industrial-climbing-and-work-at-heights/facade-conservator/offer-6980-en-20261023-000000) — Grok Bot; last reported 2026-11-23
-- [Oficial de Trabajos Verticales](https://ttrinternational.com/ofertas-de-empleo/oficial-de-trabajos-verticales-en-barcelona/) — Grok Bot; last reported 2026-12-01
+- [Oficial de Trabajos Verticales](https://ttrinternational.com/ofertas-de-empleo/oficial-de-trabajos-verticales-en-barcelona/) — Grok Bot / ChatGPT; last reported 2026-12-03
 
 - [Trabajador/a de Altura (instalador sistemas anticaída)](https://www.infojobs.net/catarroja/trabajador-altura/of-i4f11f6f6fb4548a8a3e5597b9d5170) — Claude; last reported 2026-11-14
 - [Empresa o Autónomo Especialista en Trabajos Verticales](https://www.infojobs.net/cornella-de-llobregat/empresa-autonomo-especialista-trabajos-verticales/of-i19ccfcd7e24c96b6af48595e3c8a3e) — Claude; last reported 2026-11-14
@@ -3513,6 +3581,10 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 
 
 - [Operarios trabajos verticales IRATA/ANETVA](https://ttrinternational.com/ofertas-de-empleo/oferta-de-empleo-irata-trabajos-verticales-anetva/) — Grok Bot; last reported 2026-11-30
+
+
+- [Especialista en trabajos verticales - obra civil](https://www.anetva.org/oferta-de-empleo/especialista-trabajos-verticales-obra-civil/) — Claude; last reported 2026-12-02
+- [Montador/a de Protecciones Colectivas y Sistemas de Seguridad en Altura](https://www.infojobs.net/valencia/montador-protecciones-colectivas-sistemas-seguridad-altura/of-i98b4e56daf468c88b79bd12f1cb408) — Claude; last reported 2026-12-03
 
 ## Sweden
 
@@ -3660,6 +3732,9 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 
 
 - [Monteur:in (80–100%)](https://bossard-geiser.ch/jobs/monteur-in-80-100) — Grok Bot; last reported 2026-12-01
+
+
+- [Installer (80-100%)](https://join.com/companies/bossard-geiser/jobs/14284407) — Claude; last reported 2026-12-03
 
 ## United Kingdom
 
@@ -4096,7 +4171,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Rope Access L3 Electrical Technician](https://rigg-access.com/jobs/rope-access-l3-electrical-technician/10403) — Claude; last reported 2026-09-20
 - [Rope Access L3 Multi-NDT Technician 1](https://workopia.io/jobs/8fed19eb9d1df0e77bbf406863de98d3) — Claude; last reported 2026-09-28
 - [Rope Access L3 Multi-NDT Technician 1](https://workopia.io/jobs/92b364fb899c7d227258b3e341f4f01d) — Claude; last reported 2026-09-28
-- [Rope Access L3 Supervisor](https://findajob.dwp.gov.uk/details/17702160) — Claude; last reported 2026-08-24
+- [Rope Access L3 Supervisor](https://findajob.dwp.gov.uk/details/17702160) — Claude; last reported 2026-12-03
 - [Rope Access L3 Technician with NDT](https://careers.oceaneering.com/global/en/job/28636/Rope-Access-L3-Technician-with-NDT) — Claude; last reported 2026-08-29
 - [Rope Access L3 Technician with NDT](https://findajob.dwp.gov.uk/details/16177772) — Claude; last reported 2026-08-10
 - [Rope Access L3 with NDT](https://uk.linkedin.com/jobs/view/rope-access-l3-with-ndt-at-can-group-4470419251) — ChatGPT; last reported 2026-10-05
@@ -4189,7 +4264,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Rope Access Pipefitter](https://www.cv-library.co.uk/job/224349085/Rope-Access-Pipefitter) — Claude; last reported 2026-08-12
 - [Rope Access Pipefitter for Drilling Platform (UK)](https://oceancrew.org/vacancies/drilling/fitter/rope-access-pipefitter-for-drilling-platform-uk_02-05-2026) — Claude; last reported 2026-09-23
 - [Rope Access Pipefitters - Offshore - North Sea](https://uk.linkedin.com/jobs/view/rope-access-pipefitters-%E2%80%93-offshore-%E2%80%93-north-sea-at-kite-consulting-group-4174806252) — Claude; last reported 2026-08-15
-- [Rope Access Plater](https://findajob.dwp.gov.uk/details/16879661?lang_code=en) — Claude; last reported 2026-08-15
+- [Rope Access Plater](https://findajob.dwp.gov.uk/details/16879661?lang_code=en) — Claude; last reported 2026-12-03
 - [Rope Access Plater](https://findajob.dwp.gov.uk/details/17209316) — Claude; last reported 2026-08-09
 - [Rope Access Plater](https://uk.linkedin.com/jobs/view/rope-access-plater-at-altitude-select-3846478304) — Claude; last reported 2026-08-15
 - [Rope Access Plater](https://www.cv-library.co.uk/job/224348955/Rope-Access-Plater) — Claude; last reported 2026-08-15
@@ -4273,7 +4348,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Rope Access Technician (Level 2)](https://www.jobsatheight.com/jobs/rope-access-technician-level-2-795bf7d0) — Claude; last reported 2026-09-01
 - [Rope Access Technician (Level 3)](https://jobs.ocs.com/vacancies/41292/rope-access-technician-level-3.html) — Claude; last reported 2026-09-29
 - [Rope Access Technician (Level 3)](https://to.indeed.com/aanbb8rdf7rd) — Claude; last reported 2026-08-08
-- [Rope Access Technician (Level 3)](https://uk.jooble.org/jdp/-2672323770406086694) — Claude; last reported 2026-11-29
+- [Rope Access Technician (Level 3)](https://uk.jooble.org/jdp/-2672323770406086694) — Claude; last reported 2026-12-03
 - [Rope Access Technician (Riverside Park)](https://www.totaljobs.com/job/rope-access-technician/altrad-integrity-services-limited-job107655929) — Claude; last reported 2026-08-20
 - [Rope Access Technician (Window Cleaning)](https://irata.org/jobs/article/rope-access-technician-window-cleaning-68fb55518af322.60786892/) — Claude; last reported 2026-10-30
 - [Rope Access Technician - Level 3](https://findajob.dwp.gov.uk/details/16564096) — Claude; last reported 2026-08-23
@@ -4478,7 +4553,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [IRATA Rope Access Technician](https://to.indeed.com/aapgzltsdpty) — Claude; last reported 2026-11-04
 - [Rope Access Insulator](https://www.cangroup.net/rope-access-insulator/) — ChatGPT; last reported 2026-11-07
 
-- [Rope Access Estimator (Structures)](https://www.reed.co.uk/jobs/rope-access-estimator-structures/57533253) — Grok Bot; last reported 2026-11-08
+- [Rope Access Estimator (Structures)](https://www.reed.co.uk/jobs/rope-access-estimator-structures/57533253) — Grok Bot; last reported 2026-12-04
 - [Siemens TT-I Technician](https://career.muehlhan.com/jobs/8674534-tt-i) — Grok Bot; last reported 2026-12-02
 - [Rope Access Technician Level 1 – Holmfirth / Huddersfield](https://www.contractoruk.com/job/529754-rope_access_technician_level_1) — Grok Bot; last reported 2026-11-13
 - [Experienced Blade Technicians – UK & Europe 2027](https://gevgroupltd.recruitee.com/o/experienced-blade-technicians-uk-europe-2027) — Grok Bot; last reported 2026-11-09
@@ -4487,10 +4562,10 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [IRATA Level 3 Rope Access Technician](https://sasafety.co.uk/irata-l3-tech-job/) — Grok Bot; last reported 2026-11-10
 - [Rope Access L3 with NDT](https://www.cangroup.net/rope-access-l3-with-ndt/) — Grok Bot; last reported 2026-11-10
 
-- [Rope Access Technician (IRATA L1, L2 & L3)](https://www.sutrogroup.co.uk/careers/rope-access-roles/) — Claude / Grok Bot; last reported 2026-12-02
+- [Rope Access Technician (IRATA L1, L2 & L3)](https://www.sutrogroup.co.uk/careers/rope-access-roles/) — Claude / Grok Bot; last reported 2026-12-04
 
-- [Rope Access Level 1/2 Pipefitter](https://www.totaljobs.com/job/rope-access-level-1-2-pipefitter-leeds-yorkshire/texo-recruitment-limited-job108313722) — Grok Bot; last reported 2026-12-02
-- [Rope Access Level 1/2 Plater](https://www.totaljobs.com/job/rope-access-level-1-2-plater/texo-recruitment-limited-job108313687) — Grok Bot; last reported 2026-12-02
+- [Rope Access Level 1/2 Pipefitter](https://www.totaljobs.com/job/rope-access-level-1-2-pipefitter-leeds-yorkshire/texo-recruitment-limited-job108313722) — Grok Bot; last reported 2026-12-04
+- [Rope Access Level 1/2 Plater](https://www.totaljobs.com/job/rope-access-level-1-2-plater/texo-recruitment-limited-job108313687) — Grok Bot; last reported 2026-12-04
 - [Rope Access Technician Level 1 or 2](https://www.gumtree.com/p/construction-jobs/rope-access-technician-level-1/5419308671) — ChatGPT; last reported 2026-11-14
 
 - [IRATA LEVEL 3 Blade Inspection and Repair Technicians](https://windtex.co.uk/jobs/blade-inspection-and-repair-technicians) — Claude; last reported 2026-11-14
@@ -4520,6 +4595,13 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Rope Access Technician, short-duration contract](https://cowstail.app/jobs/gt46rvc28f) — Grok Bot; last reported 2026-11-26
 
 - [IRATA L1 geotechnical, 2-week temp (Skipton BD23)](https://jobs.alphajobs.net/job/irata-l1-bd23-1210-1358.aspx) — Grok Bot; last reported 2026-11-30
-- [Full time rope access tech (London), IRATA L1+](https://cowstail.app/jobs/8wjmdry627) — Grok Bot; last reported 2026-12-02
+- [Full time rope access tech (London), IRATA L1+](https://cowstail.app/jobs/8wjmdry627) — Grok Bot; last reported 2026-12-04
 
 - [Bird Proofing Technician](https://npta.org.uk/bird-proofing-technician-central-london) — Claude; last reported 2026-11-30
+
+- [Abseiler (Rope Access Technician)](https://to.indeed.com/aanmwv7dmwkc) — Claude; last reported 2026-12-03
+- [Blade Technicians - spot metal repairs (various Vestas sites)](https://cowstail.app/jobs/6c2g3e39wz) — Grok Bot; last reported 2026-12-04
+- [Rope Access Rigger - Offshore (North Sea)](https://cowstail.app/jobs/vejuztzu7j) — Grok Bot; last reported 2026-12-03
+- [Blade Repair Level 3 Rope Access Technician (UK/EU/APAC, from Feb 2027)](https://contractorjobs.oeg.group/job/blade-repair-level-3-rope-access-technician-uk-eu-apac-638.aspx) — Grok Bot; last reported 2026-12-03
+- [Blade Technicians - spot metal repairs (various Vestas sites), second posting](https://cowstail.app/jobs/quxjfszhbf) — Grok Bot; last reported 2026-12-04
+- [All levels - Vegetation clearance (Herne Hill, SE24)](https://cowstail.app/jobs/bwaarkjhmj) — Grok Bot; last reported 2026-12-04
