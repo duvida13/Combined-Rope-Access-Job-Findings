@@ -545,3 +545,8 @@ The cumulative vacancy row remains under Norway pending a confirmable location. 
 
 - Claude’s 26 August observation lists Belgium and marks the vacancy unverified. [Earlier source](https://github.com/duvida13/rope-access-job-search/blob/main/digests/2026-08-26.md)
 - Grok Bot’s 4 December digest labels the role Netherlands and reports that the page redirects to a general listing. The location remains unresolved. [Current source](https://github.com/duvida13/GROK-BOT/blob/3871845ed06bf782f76564c6a64e3ecf34a8d609/finds/2026-12-04.md)
+
+## IRATA Equipment and Standards Technical Officer — Ashford
+
+- Claude’s 6 December digest reports this role closed. [Source digest](https://github.com/duvida13/rope-access-job-search/blob/bf856bd68cea6a1736dcedcd3ebfedd2ec6170f7/digests/2026-12-06.md)
+- IRATA’s role-specific page still displays instructions for the September 2025 advert. The archived date and page content leave current application acceptance unresolved. [IRATA vacancy page](https://irata.org/jobs/article/equipment-and-standards-technical-officer/)
