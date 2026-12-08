@@ -8,7 +8,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 
 ## Countries
 
-- [Austria (28)](#austria)
+- [Austria (30)](#austria)
 - [Belgium (113)](#belgium)
 - [Country needs review (39)](#country-needs-review)
 - [Cyprus (1)](#cyprus)
@@ -16,7 +16,7 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Denmark (78)](#denmark)
 - [Estonia (2)](#estonia)
 - [Finland (3)](#finland)
-- [France (1273)](#france)
+- [France (1274)](#france)
 - [Germany (444)](#germany)
 - [Iceland (1)](#iceland)
 - [Ireland (95)](#ireland)
@@ -69,6 +69,10 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 - [Industrial rope access technician – masonry, rendering & façades](https://www.zweiseil.at/en/careers/masonry-rendering-and-facades/) — Grok Bot; last reported 2026-11-11
 - [Industrial rope access technician – metalwork & installation](https://www.zweiseil.at/en/careers/metalwork-and-installation/) — Grok Bot; last reported 2026-11-11
 - [Höhenarbeiter:in für Taubenabwehr](https://www.attensam.at/karriere/l5uilfd4ogspsxq6fa893mcx6vzebqu/) — Grok Bot; last reported 2026-11-19
+
+
+- [Monteur/in bzw. Schlosser/in](https://www.simplyhired.at/job/6m_tIBl1HiETf-6cVxzQRYs-JTl7AY3rk1tA4OzeLfmNTBHKUDwJQA) — ChatGPT; last reported 2026-12-08
+- [Dachdecker/in](https://jobs.ams.at/public/emps/jobs/f9915725-a607-3321-aa8a-17348ee54a0e) — ChatGPT; last reported 2026-12-08
 
 ## Belgium
 
@@ -1669,6 +1673,9 @@ For the newest additions, see [latest findings](latest.md). For full source stat
 
 - [Cordiste Urbain (Nice)](https://www.hellowork.com/fr-fr/emplois/86168253.html) — Grok Bot; last reported 2026-12-07
 - [Applicateur Hygiéniste Travail sur Corde](https://www.hellowork.com/fr-fr/emplois/86049285.html) — Grok Bot; last reported 2026-12-07
+
+
+- [Chargé d’affaires ravalement / cordistes](https://to.indeed.com/aapdk4jp7pnh) — Claude; last reported 2026-12-07
 
 ## Germany
 
