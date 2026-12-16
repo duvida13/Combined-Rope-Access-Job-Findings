@@ -104,3 +104,5 @@ Each requested merge has its own folder. For runs after the 29 September baselin
 - [2026-12-14-01](2026-12-14-01/) — 6 new non-closed individual links, 21 vacancy rechecks, 1 new review link, 2 review-link rechecks, 12 source-reported closures or expirations and 1 retained closure, 0 reopenings, and 0 unresolved status conflicts.
 
 - [2026-12-15-01](2026-12-15-01/) — 11 new non-closed individual links, 31 vacancy rechecks, 5 new review links, 17 closures or expirations, 0 reopenings, and 0 unresolved status conflicts.
+
+- [2026-12-16-01](2026-12-16-01/) — 26 new non-closed individual links, 21 vacancy rechecks, 1 new review link, 4 review-link rechecks, 14 closures or expirations, 0 reopenings, and 0 unresolved status conflicts.

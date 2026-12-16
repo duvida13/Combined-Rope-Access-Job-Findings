@@ -550,3 +550,12 @@ The cumulative vacancy row remains under Norway pending a confirmable location. 
 
 - Claude’s 6 December digest reports this role closed. [Source digest](https://github.com/duvida13/rope-access-job-search/blob/bf856bd68cea6a1736dcedcd3ebfedd2ec6170f7/digests/2026-12-06.md)
 - IRATA’s role-specific page still displays instructions for the September 2025 advert. The archived date and page content leave current application acceptance unresolved. [IRATA vacancy page](https://irata.org/jobs/article/equipment-and-standards-technical-officer/)
+
+## Baltic DIA wind-turbine rope access — work country
+
+- ChatGPT’s 15 December digest places this recruiter advert in Germany. [ChatGPT finding](https://github.com/duvida13/ChatGPT-Daily-Job-Search-Rope-Access-/blob/f6ffd346784723e21de54ff05c9eacc0be90a736/digests/2026-12-15.md)
+- Grok Bot’s 16 December digest mentions Rotterdam. Its ledger describes the recruiter URL’s work as Germany and lists the Evolc mirror under the Netherlands. [Grok Bot finding](https://github.com/duvida13/GROK-BOT/blob/f241e4cc4e952027ebdd05816063735cafdd9e4e/finds/2026-12-16.md) · [Ledger](https://github.com/duvida13/GROK-BOT/blob/f241e4cc4e952027ebdd05816063735cafdd9e4e/context/ledger.csv)
+
+## Matching Marines rope-access technician — status of the vacancy page
+
+- Grok Bot’s 16 December digest lists Matching Marines as open. Its ledger marks the general careers page live and the individual vacancy page unverified. [Grok Bot finding](https://github.com/duvida13/GROK-BOT/blob/f241e4cc4e952027ebdd05816063735cafdd9e4e/finds/2026-12-16.md) · [Ledger](https://github.com/duvida13/GROK-BOT/blob/f241e4cc4e952027ebdd05816063735cafdd9e4e/context/ledger.csv)
