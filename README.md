@@ -4,10 +4,10 @@ This repository collects **position titles and vacancy links** reported by four 
 
 ## Open the findings
 
-- [Latest merge](latest.md) — 16 December run with 26 new non-closed individual links, 21 vacancy rechecks, 1 new review link, 4 review-link rechecks, 14 closures or expirations, 0 reopenings, and 0 unresolved status conflicts.
+- [Latest merge](latest.md) — 17 December run with 7 new non-closed individual links, 53 vacancy rechecks, 4 review-link rechecks, 25 closures or expirations, 0 reopenings, and 0 unresolved status conflicts.
 - [All findings by country](all-findings.md) — the full historical vacancy list in a browsable Markdown format, with position, source agents, and last reported date.
 - [Merge runs](merges/README.md) — one folder per requested merge, with only jobs first reported since the previous run clearly separated from rechecks.
-- [Vacancy links (CSV)](vacancies.csv) — 4,465 distinct individual or shortened job URLs from the published history. Sort by `latest_source_date` before opening. Historical entries are **not automatically current vacancies**.
+- [Vacancy links (CSV)](vacancies.csv) — 4,480 distinct individual or shortened job URLs from the published history. Sort by `latest_source_date` before opening. Historical entries are **not automatically current vacancies**.
 - [Links needing review](review-links.csv) — 216 search, careers, training, open-application, or incomplete job pages kept separately because they do not identify one posting reliably.
 - [Source differences](conflicts.md) — same-link wording, country, or status differences that warrant human review. All source claims are retained.
 

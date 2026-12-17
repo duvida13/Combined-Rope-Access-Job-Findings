@@ -559,3 +559,13 @@ The cumulative vacancy row remains under Norway pending a confirmable location. 
 ## Matching Marines rope-access technician — status of the vacancy page
 
 - Grok Bot’s 16 December digest lists Matching Marines as open. Its ledger marks the general careers page live and the individual vacancy page unverified. [Grok Bot finding](https://github.com/duvida13/GROK-BOT/blob/f241e4cc4e952027ebdd05816063735cafdd9e4e/finds/2026-12-16.md) · [Ledger](https://github.com/duvida13/GROK-BOT/blob/f241e4cc4e952027ebdd05816063735cafdd9e4e/context/ledger.csv)
+
+## OEG Rope Access Supervisor, reference 002442 — work locations
+
+- Claude’s 15 December digest identifies Aberdeen. Its 16 December digest identifies Den Helder and gives the same URL. [15 December digest](https://github.com/duvida13/rope-access-job-search/blob/13cd8c21b5a01b0a464a7194975122acfd5f700f/digests/2026-12-15.md) · [16 December digest](https://github.com/duvida13/rope-access-job-search/blob/c2d8bdcdf71572f9075a24dd46e18ed540365209/digests/2026-12-16.md)
+- The employer page lists Aberdeen or Liverpool in the UK and Den Helder in the Netherlands for the same requisition. The cumulative index now shows multiple countries. [OEG vacancy page](https://www.careers.oeg.group/job/rope-access-supervisor-5926435)
+
+## Cordiste, France Travail reference 212CPLL — contract type
+
+- Claude’s 16 December digest describes a permanent role in Antony. [Claude finding](https://github.com/duvida13/rope-access-job-search/blob/c2d8bdcdf71572f9075a24dd46e18ed540365209/digests/2026-12-16.md)
+- The available France Travail copy for this reference describes a five-day MOTIV Intérim assignment. Current availability is unverified. [France Travail vacancy page](https://candidat.francetravail.fr/offres/recherche/detail/212CPLL)
