@@ -12,6 +12,7 @@ Use this procedure whenever the user asks for combined findings again. **Do not 
    - `live` is an active source claim;
    - `unverified` or `needs-revalidation` may be retained, but must never be described as verified live.
    If observations conflict, use the later timestamp when one is available. If same-date ordering is unknown, put the URL in the disagreement/review section and do not present it as active.
+   When a source explicitly corrects an erroneous closure, retain the original observation and record the restored status under reopenings, including the reason and exact posting ID. A generic translated interface string can appear on active listings. Prefer job-specific structured status or explicit vacancy-level closure evidence when available. See the [18 December OLX correction](merges/2026-12-18-01/correction-2026-12-18.md).
 6. Compare each normalized individual vacancy URL with the cumulative `vacancies.csv` **before** adding it. The run's primary classifications are mutually exclusive:
    - `New findings`: URLs absent from the prior cumulative snapshot whose current-run status is not a closure state;
    - `Previously listed — rechecked or changed`: existing URLs re-observed without a closure or reopening transition; show the current status in every bullet;

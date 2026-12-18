@@ -4,11 +4,11 @@ This repository collects **position titles and vacancy links** reported by four 
 
 ## Open the findings
 
-- [Latest merge](latest.md) — 17 December run with 7 new non-closed individual links, 53 vacancy rechecks, 4 review-link rechecks, 25 closures or expirations, 0 reopenings, and 0 unresolved status conflicts.
+- [Latest merge](latest.md) — 18 December run with 21 new non-closed individual links, 42 vacancy rechecks, 4 new review links, 1 review-link recheck, 27 closures or expirations including retained closures, 4 source reopening or correction events, and 0 unresolved status conflicts.
 - [All findings by country](all-findings.md) — the full historical vacancy list in a browsable Markdown format, with position, source agents, and last reported date.
 - [Merge runs](merges/README.md) — one folder per requested merge, with only jobs first reported since the previous run clearly separated from rechecks.
-- [Vacancy links (CSV)](vacancies.csv) — 4,480 distinct individual or shortened job URLs from the published history. Sort by `latest_source_date` before opening. Historical entries are **not automatically current vacancies**.
-- [Links needing review](review-links.csv) — 216 search, careers, training, open-application, or incomplete job pages kept separately because they do not identify one posting reliably.
+- [Vacancy links (CSV)](vacancies.csv) — 4,510 distinct individual or shortened job URLs from the published history. Sort by `latest_source_date` before opening. Historical entries are **not automatically current vacancies**.
+- [Links needing review](review-links.csv) — 220 search, careers, training, open-application, or incomplete job pages kept separately because they do not identify one posting reliably.
 - [Source differences](conflicts.md) — same-link wording, country, or status differences that warrant human review. All source claims are retained.
 
 ## How this snapshot was made
@@ -29,3 +29,5 @@ URLs were grouped only when their normalized URL matched (protocol, `www`, trail
 An external scheduled task requests an incremental merge daily at 01:00 Europe/Amsterdam; the repository itself has no GitHub Actions workflow. [The merge procedure](MERGE.md) uses saved source commit IDs and observation records to process only work published after the previous merge. Each run gets a new folder in [merges/](merges/README.md), while the cumulative CSV and country page preserve the full history.
 
 The 14 October run received a [status-classification correction](merges/2026-10-14-01/correction-2026-10-14.md): source-reported closures must be recorded only as closures, never presented or counted as current new/rechecked opportunities.
+
+The [18 December OLX correction](merges/2026-12-18-01/correction-2026-12-18.md) records four source-restored statuses and explains how to preserve the evidence for corrected closure claims.

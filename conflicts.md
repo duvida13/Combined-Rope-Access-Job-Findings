@@ -569,3 +569,8 @@ The cumulative vacancy row remains under Norway pending a confirmable location. 
 
 - Claude’s 16 December digest describes a permanent role in Antony. [Claude finding](https://github.com/duvida13/rope-access-job-search/blob/c2d8bdcdf71572f9075a24dd46e18ed540365209/digests/2026-12-16.md)
 - The available France Travail copy for this reference describes a five-day MOTIV Intérim assignment. Current availability is unverified. [France Travail vacancy page](https://candidat.francetravail.fr/offres/recherche/detail/212CPLL)
+
+## Adéquat rope-access UT inspections — Dunkerque and Île-de-France
+
+- Grok Bot’s 18 December digest describes the two cards as one campaign. [Source finding](https://github.com/duvida13/GROK-BOT/blob/839b2f34896fcd65030b4c954626400ce4d280f5/finds/2026-12-18.md)
+- The public adverts describe different work environments and locations, one at an industrial metallurgy client in Dunkerque and the other at a leisure site in the northern Île-de-France area. Each carries its own posting ID. [Dunkerque advert](https://www.hellowork.com/fr-fr/emplois/86601037.html) · [Paris advert](https://www.hellowork.com/fr-fr/emplois/86601021.html)
