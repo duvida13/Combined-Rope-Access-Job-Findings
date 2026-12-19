@@ -574,3 +574,12 @@ The cumulative vacancy row remains under Norway pending a confirmable location. 
 
 - Grok Bot’s 18 December digest describes the two cards as one campaign. [Source finding](https://github.com/duvida13/GROK-BOT/blob/839b2f34896fcd65030b4c954626400ce4d280f5/finds/2026-12-18.md)
 - The public adverts describe different work environments and locations, one at an industrial metallurgy client in Dunkerque and the other at a leisure site in the northern Île-de-France area. Each carries its own posting ID. [Dunkerque advert](https://www.hellowork.com/fr-fr/emplois/86601037.html) · [Paris advert](https://www.hellowork.com/fr-fr/emplois/86601021.html)
+
+## MOVE Vertical Concepts Düsseldorf — original BA listing and OproMa mirror
+
+- Grok Bot reported the OproMa card closed on 11 December. ChatGPT's 19 December digest reports the BA application URL live. [11 December findings](merges/2026-12-11-01/findings.md) · [ChatGPT finding](https://github.com/duvida13/ChatGPT-Daily-Job-Search-Rope-Access-/blob/02b17096191ea281b32e282cd38135cb5345784d/digests/2026-12-19.md)
+- The OproMa card 14281189 links to a BA search for reference 10001-1000562736-S and carries the same employer, work location and four-day week. The 19 December findings count this as an existing job with the newly observed official application URL. Each URL retains its own source status. [OproMa card](https://portal.oproma.de/jobs/industriekletterer-m-w-d-ID-14281189) · [BA listing](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000562736-S)
+
+## Volnamista Czech vacancy pages — consent redirect
+
+- Grok Bot’s 19 December digest places two Volnamista pages under closures. Its ledger identifies a redirect to a consent screen on both pages, leaving their underlying vacancy status uncertain. The closure section records the source's classification and this limitation. [Grok Bot finding](https://github.com/duvida13/GROK-BOT/blob/8ad8b392120c8d293a9032c1e787581187642376/finds/2026-12-19.md) · [Ledger](https://github.com/duvida13/GROK-BOT/blob/8ad8b392120c8d293a9032c1e787581187642376/context/ledger.csv)
