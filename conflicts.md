@@ -583,3 +583,11 @@ The cumulative vacancy row remains under Norway pending a confirmable location. 
 ## Volnamista Czech vacancy pages — consent redirect
 
 - Grok Bot’s 19 December digest places two Volnamista pages under closures. Its ledger identifies a redirect to a consent screen on both pages, leaving their underlying vacancy status uncertain. The closure section records the source's classification and this limitation. [Grok Bot finding](https://github.com/duvida13/GROK-BOT/blob/8ad8b392120c8d293a9032c1e787581187642376/finds/2026-12-19.md) · [Ledger](https://github.com/duvida13/GROK-BOT/blob/8ad8b392120c8d293a9032c1e787581187642376/context/ledger.csv)
+
+## OEG and Edilfix — 20 December withdrawals from live list
+
+- Grok Bot’s 20 December digest includes OEG entry-level blade repair and Edilfix Padova under closures but explicitly says both are now unverified. Its ledger records HTTP 202 without job content for OEG and a timeout for Edilfix. Their underlying vacancy status remains unconfirmed. Both appear only in the closure/withdrawal section. [Grok Bot digest](https://github.com/duvida13/GROK-BOT/blob/8bf188495fa02d6a540ccc449ea19ae8008fe308/finds/2026-12-20.md) · [Ledger](https://github.com/duvida13/GROK-BOT/blob/8bf188495fa02d6a540ccc449ea19ae8008fe308/context/ledger.csv)
+
+## DEJobs ad hoc NDT technician — employer attribution
+
+- Claude’s 19 December digest attributes the Aberdeen listing to Buck/DEJobs; earlier observations associate the same DEJobs ID with Bilfinger and Oceaneering. Current vacancy status and employer remain unverified. [Claude digest](https://github.com/duvida13/rope-access-job-search/blob/05329313885de8f4e8a31606cbee7f6e84e4b6f0/digests/2026-12-19.md) · [Mirror group](merges/2026-12-20-01/potential-mirrors.md#ad-hoc-rope-access-ndt-technician--aberdeen-united-kingdom)
