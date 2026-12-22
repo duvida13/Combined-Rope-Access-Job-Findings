@@ -591,3 +591,11 @@ The cumulative vacancy row remains under Norway pending a confirmable location. 
 ## DEJobs ad hoc NDT technician — employer attribution
 
 - Claude’s 19 December digest attributes the Aberdeen listing to Buck/DEJobs; earlier observations associate the same DEJobs ID with Bilfinger and Oceaneering. Current vacancy status and employer remain unverified. [Claude digest](https://github.com/duvida13/rope-access-job-search/blob/05329313885de8f4e8a31606cbee7f6e84e4b6f0/digests/2026-12-19.md) · [Mirror group](merges/2026-12-20-01/potential-mirrors.md#ad-hoc-rope-access-ndt-technician--aberdeen-united-kingdom)
+
+## Flex Wind Rejobs 162294 — work location
+
+- Claude’s 21 December digest groups the listing under the Netherlands and describes Europe-wide travel. The earlier combined record identifies Denmark with country uncertain. The reporting geography remains uncertain. [Claude digest](https://github.com/duvida13/rope-access-job-search/blob/e2ebd5eb6761ad62bc9def5286b2b271872a4ed5/digests/2026-12-21.md)
+
+## Edilfix Padova — source verification restored
+
+- Grok Bot’s 22 December digest reports a renewed deadline reminder for Jobmonster 285704 and its ledger records HTTP 200 and live status after the timeout on 20 December. The 22 December merge records the source-status restoration. [Grok Bot digest](https://github.com/duvida13/GROK-BOT/blob/3eaa9b5ade83497dadb50cc6d988eb35d80abc3e/finds/2026-12-22.md) · [Ledger](https://github.com/duvida13/GROK-BOT/blob/3eaa9b5ade83497dadb50cc6d988eb35d80abc3e/context/ledger.csv)
