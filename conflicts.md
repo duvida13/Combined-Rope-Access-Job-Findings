@@ -599,3 +599,11 @@ The cumulative vacancy row remains under Norway pending a confirmable location. 
 ## Edilfix Padova — source verification restored
 
 - Grok Bot’s 22 December digest reports a renewed deadline reminder for Jobmonster 285704 and its ledger records HTTP 200 and live status after the timeout on 20 December. The 22 December merge records the source-status restoration. [Grok Bot digest](https://github.com/duvida13/GROK-BOT/blob/3eaa9b5ade83497dadb50cc6d988eb35d80abc3e/finds/2026-12-22.md) · [Ledger](https://github.com/duvida13/GROK-BOT/blob/3eaa9b5ade83497dadb50cc6d988eb35d80abc3e/context/ledger.csv)
+
+## Arbeitsagentur 10001-1003809419-S — employer and locality
+
+- Claude’s 22 December digest names BASF SE in Ludwigshafen. Earlier reports attribute the exact same reference to ACB Job Agentur Cottbus in Schwarzheide; the 21 November Claude report named KAEFER. Current employer, locality and availability remain uncertain. [Current digest](https://github.com/duvida13/rope-access-job-search/blob/531c0ed2365b58ec3e9a1a5b4b0992120e0e1f79/digests/2026-12-22.md) · [Earlier Grok Bot finding](https://github.com/duvida13/GROK-BOT/blob/main/finds/2026-10-12.md)
+
+## Odfjell team lead 899217 — unverified repost after confirmed closure
+
+- Claude reported the exact URL closed on 14 December. Its 22 December digest lists an unverified repost, with no confirmation of reopening. The combined run retains the prior closure in its closure section and records the new source claim. [14 December digest](https://github.com/duvida13/rope-access-job-search/blob/f67e6729fbb8cc161ae48c4f0aef24d2adb84b31/digests/2026-12-14.md) · [22 December digest](https://github.com/duvida13/rope-access-job-search/blob/531c0ed2365b58ec3e9a1a5b4b0992120e0e1f79/digests/2026-12-22.md)
