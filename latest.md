@@ -1,123 +1,171 @@
-# Combined findings — 2026-12-23
+# Combined findings — 2026-12-24
 
-Coverage runs from the 22 December checkpoint through the 23 December check-in (Europe/Amsterdam).
+Coverage runs from the 23 December checkpoint through the 24 December check-in (Europe/Amsterdam).
 
-7 new non-closed individual links, 24 vacancy rechecks or matched reposts, 1 new review link, 0 review-link rechecks, 16 closure-section URL events (including one retained closure), 0 reopenings, and 0 unresolved current-run status conflicts.
+11 new non-closed individual links, 45 vacancy rechecks or matched reposts, 0 new review links, 0 review-link rechecks, 20 closure-section URL events (including one retained closure), 0 reopenings, and 0 unresolved current-run status conflicts.
 
-48 URL-level observations (ChatGPT 2, Claude 16, Grok Bot 30). Five repeated source mentions were consolidated (four ChatGPT index mentions and the repeated Grok Bot Chiva item). Eight newly observed URLs match earlier recruitment or posting references and are counted as rechecks. New individual links by source: ChatGPT 0, Claude 4, Grok Bot 3.
+76 URL-level observations (ChatGPT 9, Claude 9, Grok Bot 58). Three repeated ChatGPT index mentions were consolidated. Two newly observed reissue URLs match earlier recruitment. New individual links by source: ChatGPT 1, Claude 1, Grok Bot 9.
 
-Possible mirrors, URL variants and source-reported reissues are documented. [Potential mirrors](merges/2026-12-23-01/potential-mirrors.md)
+Four new mirror/campaign groups document reported reissues, exact equivalents and uncertain distinct URLs. [Potential mirrors](merges/2026-12-24-01/potential-mirrors.md)
 
-## New findings — individual vacancies (7)
-
-### Belgium
-
-- [Rigger Klimmer](https://www.vdab.be/vindeenjob/vacatures/74229480/rigger-klimmer) — Employer unstated (VDAB) · Claude · current source status: unverified according to Claude · 2026-12-22 · Rigger/climber; employer and level unverified
-
-### Germany
-
-- [Instandsetzer (m/w/d) für Sanierungsprojekte im Bereich Windkraftanlagen](https://to.indeed.com/aah9zdgjlvd8) — Supianek Baugesellschaft mbH · Claude · current source status: unverified according to Claude · 2026-12-22 · Düsseldorf; wind refurbishment; dated 17 December; rope requirement unconfirmed; potential overlap with earlier refurbishment lead
-- [Monteur (m/w/d) für Sanierungsprojekte im Bereich Windkraftanlagen](https://to.indeed.com/aappvn8cww6f) — Supianek Baugesellschaft mbH · Claude · current source status: unverified repost according to Claude · 2026-12-22 · Hilden; source reports repost dated 17 December; new short URL; potential overlap with earlier fitter adverts
-
-### Spain
-
-- [Reparador/a de Palas Eólicas con IRATA (Pamplona)](https://www.jobijoba.es/oferta-empleo/69/3c80eec6f899b96638df459b088cacd4) — Grupo Eosol · Grok Bot · current source status: live according to Grok Bot · 2026-12-23 · Posted 17 December; L1–L3, GWO BST/BTT/Blade Repair and two years of blade repair experience; earlier similar campaign links. Jobijoba card
-- [Técnico de Trabajos Verticales](https://www.anetva.org/oferta-de-empleo/tecnico-de-trabajos-verticales-2/) — Employer unstated (ANETVA) · Claude · current source status: unverified according to Claude · 2026-12-22 · Employer and location unspecified
-- [Técnico/a Inspección LPS](https://www.jobijoba.es/oferta-empleo/69/19353fdb6d29cfd92c9f7dcf9039c2f1) — Grupo Eosol · Grok Bot · current source status: live according to Grok Bot · 2026-12-23 · Posted 19 December; one campaign across Lugo, Pamplona, La Coruña, Sevilla, León, Palencia and Cáceres; three years' LPS inspection experience; earlier similar leads. Jobijoba card
-
-### United Kingdom
-
-- [Lightning Protection Engineer with Rope Access Prospects (training provided)](https://www.jobijoba.co.uk/detail/92/a6c84f80a4a16bc8f48fc7c1af566006) — Western Lightning Ltd · Grok Bot · current source status: live according to Grok Bot · 2026-12-23 · Kingskerswell, Devon; £35,000/year; posted 16 December. IRATA advantageous; training provided; UK licence and CSCS. Jobijoba card
-
-## Previously listed findings rechecked or matched to reposts (24)
-
-### Belgium
-
-- [IRATA L3 Technieker Offshore Industrie](https://www.vdab.be/vindeenjob/vacatures/73571813/irata-l3-technieker-offshore-industrie) — Future Services · Claude · current source status: unverified according to Claude · 2026-12-22 · Offshore industrial role; L3
+## New findings — individual vacancies (11)
 
 ### France
 
-- [Cordiste (Brix)](https://www.hellowork.com/fr-fr/emplois/85992419.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 30 December · 2026-12-23
-- [Cordiste (Rennes)](https://www.hellowork.com/fr-fr/emplois/85992449.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 30 December · 2026-12-23
-- [Cordiste (Saint-Brieuc)](https://www.hellowork.com/fr-fr/emplois/85992478.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 30 December · 2026-12-23
-- [Cordiste (Saint-Fons)](https://www.hellowork.com/fr-fr/emplois/86008097.html) — 7in · Grok Bot · current source status: live at Grok Bot’s check, deadline 30 December · 2026-12-23
-- [Cordiste (Saint-Nazaire)](https://www.hellowork.com/fr-fr/emplois/85992430.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 30 December · 2026-12-23
-- [Cordiste intérim Cherbourg-en-Cotentin (50)](https://www.hellowork.com/fr-fr/emplois/85883084.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 25 December · 2026-12-23
-- [Cordiste intérim Paris (75)](https://www.hellowork.com/fr-fr/emplois/85883051.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 25 December · 2026-12-23
-- [Cordiste intérim Roubaix (59)](https://www.hellowork.com/fr-fr/emplois/85860476.html) — Temporis Interim · Grok Bot · current source status: live at Grok Bot’s check, deadline 25 December · 2026-12-23
-- [Cordiste Nucléaire CQP1, Creys-Mépieu (38)](https://www.hellowork.com/fr-fr/emplois/86723658.html) — AVS Emploi · Grok Bot · current source status: live repost according to Grok Bot · 2026-12-23 · Temporary nuclear-site work; reissued 22 December; card deadline 21 January 2027; earlier ID 85093184
-- [Technicien cordiste (CDI), Lyon](https://www.hellowork.com/fr-fr/emplois/86745275.html) — WEETALENT · Grok Bot · current source status: live repost according to Grok Bot · 2026-12-23 · Permanent; card deadline 22 January 2027; replacement for earlier ID 82101531
-
-### Germany
-
-- [Industriekletterer / Höhenarbeiter](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003809419-S) — BASF SE (according to Claude) · Claude · current source status: unverified according to Claude · 2026-12-22 · Ludwigshafen according to current digest; earlier reports attributed this same reference to ACB Job Agentur Cottbus in Schwarzheide; employer and site unresolved
+- [Chef d'équipe / Assistant cordiste urbain CDI (Mauguio)](https://www.hellowork.com/fr-fr/emplois/86766777.html) — Acrobatica (EdiliziAcrobatica France) · Grok Bot · current source status: live according to Grok Bot, card deadline 22 January 2027 · 2026-12-24 · Published campaign of eight CDI adverts posted 23 December; distinct role/locality and posting ID. Source ledger confirms this card
+- [Chef d'équipe / Assistant cordiste urbain CDI (Nice)](https://www.hellowork.com/fr-fr/emplois/86766700.html) — Acrobatica (EdiliziAcrobatica France) · Grok Bot · current source status: live according to Grok Bot, card deadline 22 January 2027 · 2026-12-24 · Published campaign of eight CDI adverts posted 23 December; distinct role/locality and posting ID. Source ledger confirms this card
+- [Chef d'équipe / Assistant cordiste urbain CDI (Paris)](https://www.hellowork.com/fr-fr/emplois/86766671.html) — Acrobatica (EdiliziAcrobatica France) · Grok Bot · current source status: live according to Grok Bot, card deadline 22 January 2027 · 2026-12-24 · Published campaign of eight CDI adverts posted 23 December; distinct role/locality and posting ID. Source ledger confirms this card
+- [Chef d'équipe / Assistant Cordiste Urbain CQP / CATC CDI (Toulouse)](https://www.hellowork.com/fr-fr/emplois/86766916.html) — Acrobatica (EdiliziAcrobatica France) · Grok Bot · current source status: live according to Grok Bot, card deadline 22 January 2027 · 2026-12-24 · Published campaign of eight CDI adverts posted 23 December; distinct role/locality and posting ID. Source ledger confirms this card
+- [Chef d'équipe cordiste urbain CQP2 / CATC CDI (Perpignan)](https://www.hellowork.com/fr-fr/emplois/86766053.html) — Acrobatica (EdiliziAcrobatica France) · Grok Bot · current source status: live according to Grok Bot, card deadline 22 January 2027 · 2026-12-24 · Published campaign of eight CDI adverts posted 23 December; distinct role/locality and posting ID. Source ledger confirms this card
+- [Cordiste couvreur/zingueur CDI (Toulouse)](https://www.hellowork.com/fr-fr/emplois/86766089.html) — Acrobatica (EdiliziAcrobatica France) · Grok Bot · current source status: live according to Grok Bot, card deadline 22 January 2027 · 2026-12-24 · Published campaign of eight CDI adverts posted 23 December; distinct role/locality and posting ID. Source ledger confirms this card
 
 ### Italy
 
-- [Lavori in quota](https://it.linkedin.com/jobs/view/lavori-in-quota-at-soluzioni-termotecniche-srl-3342548428) — Soluzioni Termotecniche Srl · Claude · current source status: unverified according to Claude · 2026-12-22 · San Dorligo della Valle, Friuli-Venezia Giulia
-- [Muratore su fune](https://www.inverticale.it/lavora-con-noi) — InVerticale · ChatGPT · current source status: live according to ChatGPT · 2026-12-23 · Role-specific hiring section for Vicenza, Verona, Brescia, Forlì and Cesena; masonry experience; employer-funded rope-access training and certification
-- [Tecnico Specializzato](https://www.riggeritalia.com/jobs/jobs-tecnico) — Rigger Italia · ChatGPT · current source status: live according to ChatGPT · 2026-12-23 · Assago/Milan; building and industrial maintenance, inspections; 2–3 years' rope experience. Direct role page for previously listed specialist recruitment; source index identifies careers-page alias
+- [Operatori su Fune (Cagliari)](https://www.jobijoba.it/annunci-di-lavoro/13/bcea6baaf5fdbe4854e67993cc0fd602) — Vertical Edilizia in Fune · Grok Bot · current source status: live according to Grok Bot · 2026-12-24 · Permanent; posted 17 December; construction experience accepted without prior rope experience; Jobijoba card
 
 ### Luxembourg
 
-- [Cordiste (intérim), Luxembourg](https://www.hellowork.com/fr-fr/emplois/86723838.html) — WORKPLACE · Grok Bot · current source status: live repost according to Grok Bot · 2026-12-23 · Source reports reissue of earlier Workplace Luxembourg recruitment; two earlier card IDs 83564026 and 85093221; French
-
-### Netherlands
-
-- [Rope Access Supervisor IRATA 3](https://bnlaltradservices.recruitee.com/o/rope-access-supervisor-irata-3-19?lang=en) — Altrad BNL Services · Claude · current source status: unverified according to Claude · 2026-12-22 · Drachten; L3
-- [Uitvoerder Rope Access](https://bnlaltradservices.recruitee.com/o/uitvoerder-rope-access-10?lang=en) — Altrad BNL Services · Claude · current source status: unverified according to Claude · 2026-12-22 · Drachten; Recruitee posting slug matches earlier localized URL
+- [Cordiste Couvreur / Etancheur / Façadier CQP Cordiste CDI (Luxembourg)](https://www.hellowork.com/fr-fr/emplois/86767249.html) — Acrobatica (EdiliziAcrobatica France) · Grok Bot · current source status: live according to Grok Bot, card deadline 22 January 2027 · 2026-12-24 · Published campaign of eight CDI adverts posted 23 December; distinct role/locality and posting ID. Source ledger confirms this card
 
 ### Spain
 
-- [Albañil en trabajos verticales (Chiva, Valencia)](https://www.jobijoba.es/oferta-empleo/69/2152d63cdb76b7f8e2e2ab952ecb6c7d) — Acrobatica Ibérica · Grok Bot · current source status: live repost according to Grok Bot · 2026-12-23 · Reissued 22 December; source identifies replacement of yesterday's Valencia card; €25,800/year; masonry
-- [Albañil en trabajos verticales en Barcelona](https://www.anetva.org/oferta-de-empleo/albanil-en-trabajos-verticales-en-barcelona/) — Employer unstated (ANETVA) · Claude · current source status: unverified according to Claude · 2026-12-22 · Barcelona; masonry
-- [Albañil en trabajos verticales en Madrid](https://www.anetva.org/oferta-de-empleo/albanil-en-trabajos-verticales-en-madrid-2/) — Employer unstated (ANETVA) · Claude · current source status: unverified according to Claude · 2026-12-22 · Madrid; masonry
-- [Especialista trabajos verticales obra civil](https://www.anetva.org/oferta-de-empleo/especialista-trabajos-verticales-obra-civil-2/) — Employer unstated (ANETVA) · Claude · current source status: unverified according to Claude · 2026-12-22 · Civil works
+- [Operarios/as trabajos verticales (Oviedo), 3 puestos](https://www.jobijoba.es/oferta-empleo/69/6600d80fdae63761da1e5125825926ca) — Domestiko.com (employer unstated) · Grok Bot · current source status: live according to Grok Bot · 2026-12-24 · Posted 23 December; temporary full-time façade repair, painting and coatings; Jobijoba card
+
+### Switzerland
+
+- [Cordiste vitreux H/F/D](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) — leteam / das team · ChatGPT · current source status: unverified as a distinct intake; current Lausanne card cited by ChatGPT · 2026-12-24 · Different posting URL; possible overlap with earlier dasteam campaign
 
 ### United Kingdom
 
-- [RR Rope Access Multi-NDT Radiographer](https://to.indeed.com/aa4rk7stcksh) — Bilfinger NL · Claude · current source status: unverified according to Claude · 2026-12-22 · Aberdeen; 21 December; source explicitly identifies duplicate/variant of yesterday's Bilfinger role
-- [Safety Technician - Fall Protection Systems](https://sonicjobs.com/uk/jobs/stoke-on-trent/safety-technician---fall-protection-systems-can6706c86cdcf93c548be57aad) — Employer unstated (SonicJobs) · Claude · current source status: unverified according to Claude · 2026-12-22 · Stoke-on-Trent; £28,000–33,600/year; same SonicJobs posting ID as earlier longer path
+- [Rope Access Insulators](https://contractoruk.com/job/503113-rope_access_insulators) — Employer unstated (ContractorUK) · Claude · current source status: unverified according to Claude · 2026-12-23 · Insulation trade combined with rope access; site unspecified
 
-## New careers and open-application links for review (1)
+## Previously listed findings rechecked or matched to reposts (45)
 
-### Denmark
+### Belgium
 
-- [Rope Access NDT Technician](https://dk.indeed.com/cmp/Swire/jobs) — Swire Renewable Energy · Claude · current source status: unverified according to Claude · 2026-12-22 · Reported Lystrup near Aarhus; company jobs list, individual advert not identified
+- [Technicien Cordiste H/F](https://groupena.teamtailor.com/jobs/8695355-technicien-cordiste-h-f) — BTH / Groupe NA · ChatGPT · current source status: live according to ChatGPT · 2026-12-24 · Mouscron; January 2027 permanent intake, IRATA 2/3. Previously indexed exact ATS ID; distinct from immediate-start L1 recruitment
+- [Technicien Cordiste H/F](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) — Groupe NA / BTH · ChatGPT · current source status: unverified according to ChatGPT · 2026-12-24 · Earlier advert blocked; distinct January L2/L3 intake has ATS ID 8695355
+
+### France
+
+- [Applicateur Hygiéniste Travail sur Corde](https://www.hellowork.com/fr-fr/emplois/86049285.html) — TECHMO HYGIENE · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24
+- [Cordiste (Brix)](https://www.hellowork.com/fr-fr/emplois/85992419.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 30 December · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Cordiste (Rennes)](https://www.hellowork.com/fr-fr/emplois/85992449.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 30 December · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Cordiste (Saint-Brieuc)](https://www.hellowork.com/fr-fr/emplois/85992478.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 30 December · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Cordiste (Saint-Fons)](https://www.hellowork.com/fr-fr/emplois/86008097.html) — 7in · Grok Bot · current source status: live at Grok Bot’s check, deadline 30 December · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Cordiste (Saint-Nazaire)](https://www.hellowork.com/fr-fr/emplois/85992430.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 30 December · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Cordiste Couvreur (Marseille)](https://www.hellowork.com/fr-fr/emplois/86041100.html) — LIP Industrie Technique et Nucléaire · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24 · One of ten LIP city cards in published campaign; exact prior indexed URL rechecked in source ledger
+- [Cordiste Couvreur (Paris)](https://www.hellowork.com/fr-fr/emplois/86041065.html) — LIP Industrie Technique et Nucléaire · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24 · One of ten LIP city cards in published campaign; exact prior indexed URL rechecked in source ledger
+- [Cordiste F/H (H/F) 44 - Loire Atlantique](https://candidat.francetravail.fr/offres/recherche/detail/2872019) — Employer unstated (France Travail) · Claude · current source status: unverified according to Claude · 2026-12-23 · Loire-Atlantique
+- [Cordiste Industrie (Fos-sur-Mer)](https://www.hellowork.com/fr-fr/emplois/86041109.html) — LIP Industrie Technique et Nucléaire · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24 · One of ten LIP city cards in published campaign; exact prior indexed URL rechecked in source ledger
+- [Cordiste Industrie (Toulouse)](https://www.hellowork.com/fr-fr/emplois/86041060.html) — LIP Industrie Technique et Nucléaire · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24
+- [Cordiste intérim Cherbourg-en-Cotentin (50)](https://www.hellowork.com/fr-fr/emplois/85883084.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 25 December · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Cordiste intérim Fécamp (76)](https://www.hellowork.com/fr-fr/emplois/85917096.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 26 December · 2026-12-24
+- [Cordiste intérim Paris (75)](https://www.hellowork.com/fr-fr/emplois/85883051.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: live at Grok Bot’s check, deadline 25 December · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Cordiste intérim Roubaix (59)](https://www.hellowork.com/fr-fr/emplois/85860476.html) — Temporis Interim · Grok Bot · current source status: live at Grok Bot’s check, deadline 25 December · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Cordiste Nucléaire CQP1, Creys-Mépieu (38)](https://www.hellowork.com/fr-fr/emplois/86723658.html) — AVS Emploi · Grok Bot · current source status: live at Grok Bot’s check · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Cordiste Urbain (Bordeaux)](https://www.hellowork.com/fr-fr/emplois/86041089.html) — LIP Industrie Technique et Nucléaire · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24 · One of ten LIP city cards in published campaign; exact prior indexed URL rechecked in source ledger
+- [Cordiste Urbain (Marseille)](https://www.hellowork.com/fr-fr/emplois/86041086.html) — LIP Industrie Technique et Nucléaire · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24 · One of ten LIP city cards in published campaign; exact prior indexed URL rechecked in source ledger
+- [Cordiste Urbain (Nice)](https://www.hellowork.com/fr-fr/emplois/86041114.html) — LIP Industrie Technique et Nucléaire · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24 · One of ten LIP city cards in published campaign; exact prior indexed URL rechecked in source ledger
+- [Cordiste Urbain (Paris)](https://www.hellowork.com/fr-fr/emplois/86041097.html) — LIP Industrie Technique et Nucléaire · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24 · One of ten LIP city cards in published campaign; exact prior indexed URL rechecked in source ledger
+- [Cordiste Urbain (Toulon)](https://www.hellowork.com/fr-fr/emplois/86041079.html) — LIP Industrie Technique et Nucléaire · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24 · One of ten LIP city cards in published campaign; exact prior indexed URL rechecked in source ledger
+- [Cordiste Urbain (Toulouse)](https://www.hellowork.com/fr-fr/emplois/85906020.html) — LIP Industrie Technique et Nucléaire · Grok Bot · current source status: live at Grok Bot’s check, deadline 26 December · 2026-12-24
+- [Cordiste Urbain (Toulouse)](https://www.hellowork.com/fr-fr/emplois/86041081.html) — LIP Industrie Technique et Nucléaire · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24 · One of ten LIP city cards in published campaign; exact prior indexed URL rechecked in source ledger
+- [Cordiste urbain CQP Cordiste/CATC CDI (Marseille 15e)](https://www.hellowork.com/fr-fr/emplois/86765064.html) — Acrobatica (EdiliziAcrobatica France) · Grok Bot · current source status: live repost campaign according to Grok Bot, card deadline 22 January 2027 · 2026-12-24 · Published campaign of eight CDI adverts posted 23 December; distinct role/locality and posting ID. Source ledger confirms this card
+- [Cordiste Urbain Nantes H/F 44](https://candidat.francetravail.fr/offres/recherche/detail/5674658) — Employer unstated (France Travail) · Claude · current source status: unverified according to Claude · 2026-12-23 · Nantes
+- [Ouvrier Cordiste (Éguilles)](https://www.hellowork.com/fr-fr/emplois/86042925.html) — AD HOC, intérim & recrutement · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24
+- [Technicien cordiste (CDI), Lyon](https://www.hellowork.com/fr-fr/emplois/86745275.html) — WEETALENT · Grok Bot · current source status: live at Grok Bot’s check · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+
+### Germany
+
+- [Vorarbeiter als Industriekletterer (m/w/d)](https://www.stepstone.de/stellenangebote--Vorarbeiter-als-Industriekletterer-m-w-d-Troisdorf-Deutschland-Industriekletterer-Bonn-Inh-Toni-Harbig--13501801-inline.html) — Industriekletterer Bonn Inh. Toni Harbig · Claude · current source status: unverified repost according to Claude · 2026-12-23 · Troisdorf; FISAT/IRATA L2 or L3 preferred; source reports repost
+
+### Italy
+
+- [Operatore su fune (Roma)](https://www.jobijoba.it/annunci-di-lavoro/13/90724efe4c5ba01b74b1c19ef10294c4) — Edilfuni srl · Grok Bot · current source status: live repost according to Grok Bot · 2026-12-24 · Posted 21 December; building renovation; source identifies earlier Rome recruitment and a replacement card
+
+### Luxembourg
+
+- [Cordiste (intérim), Luxembourg](https://www.hellowork.com/fr-fr/emplois/86723838.html) — WORKPLACE · Grok Bot · current source status: live at Grok Bot’s check · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Monteur échafaudages BTP (H/F)](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) — EYESEN / client · ChatGPT · current source status: unverified according to ChatGPT · 2026-12-24 · Exact advert inaccessible
+
+### Netherlands
+
+- [Rope Access Technician (IRATA 1)](https://bnlaltradservices.recruitee.com/o/rope-access-technician-irata-1-4?lang=en) — Altrad Services Benelux · Claude · current source status: unverified repost according to Claude · 2026-12-23 · Zuid-Holland; L1-compatible; source reports repost
+- [Werkvoorbereider Rope Access](https://bnlaltradservices.recruitee.com/o/werkvoorbereider-rope-access-3?lang=en) — Altrad Services Benelux · Claude · current source status: unverified according to Claude · 2026-12-23 · Planning/preparation office role
+
+### Romania
+
+- [Alpinist utilitar](https://mediere.anofm.ro/app/module/mediere/job/3363395) — RIGZEN GROUP SRL · Grok Bot · current source status: live at Grok Bot’s check, deadline 31 December · 2026-12-24
+
+### Spain
+
+- [Albañil en trabajos verticales (Chiva, Valencia)](https://www.jobijoba.es/oferta-empleo/69/2152d63cdb76b7f8e2e2ab952ecb6c7d) — Acrobatica Ibérica · Grok Bot · current source status: live at Grok Bot’s check · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Albañil en trabajos verticales en Valencia](https://www.anetva.org/oferta-de-empleo/albanil-en-trabajos-verticales-en-valencia/) — Employer unstated (ANETVA) · Claude · current source status: unverified according to Claude · 2026-12-23 · Valencia; same job-board URL as earlier findings; separate job-board URL from the earlier Jobijoba card
+- [Especialista trabajos verticales obra civil](https://www.anetva.org/oferta-de-empleo/especialista-trabajos-verticales-obra-civil-2/) — Employer unstated (ANETVA) · Claude · current source status: unverified according to Claude · 2026-12-23 · Civil works
+- [Peón Especialista en Trabajos Verticales](https://www.anetva.org/oferta-de-empleo/peon-especialista-en-trabajos-verticales-2/) — Employer unstated (ANETVA) · ChatGPT · current source status: unverified according to ChatGPT · 2026-12-24 · Exact advert inaccessible
+- [Reparador/a de Palas Eólicas con IRATA (Pamplona)](https://www.jobijoba.es/oferta-empleo/69/3c80eec6f899b96638df459b088cacd4) — Grupo Eosol · Grok Bot · current source status: live at Grok Bot’s check · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Técnico/a Inspección LPS](https://www.jobijoba.es/oferta-empleo/69/19353fdb6d29cfd92c9f7dcf9039c2f1) — Grupo Eosol · Grok Bot · current source status: live at Grok Bot’s check · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+
+### Switzerland
+
+- [Cordiste vitreux H/F/D](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) — leteam / das team · ChatGPT · current source status: unverified according to ChatGPT · 2026-12-24 · Historical advert inaccessible; source mentions another Lausanne card with uncertain campaign relationship
+
+### United Kingdom
+
+- [Lightning Protection Engineer with Rope Access Prospects (training provided)](https://www.jobijoba.co.uk/detail/92/a6c84f80a4a16bc8f48fc7c1af566006) — Western Lightning Ltd · Grok Bot · current source status: live at Grok Bot’s check · 2026-12-24 · Source explicitly reports all 15 URLs from 23 December still live
+- [Rope Access Technician (Level 3 x12, offshore decommissioning)](https://uk.jooble.org/jdp/-2672323770406086694) — Copius Group · Claude · current source status: unverified according to Claude · 2026-12-23 · Liverpool Bay; Level 3 only
+
+## New careers and open-application links for review (0)
+
+None.
 
 ## Previously listed review links rechecked (0)
 
 None.
 
-## Source-reported closures and expirations (16)
+## Source-reported closures and expirations (20)
 
 ### France
 
-- [Chef d'équipe cordiste maçon (H/F)](https://www.hellowork.com/fr-fr/emplois/81535243.html) — LPA Lauragais Pyrénées Accès · Grok Bot · current source status: expired (22 December deadline, confirmed by 23 December ledger) · 2026-12-23 · Published aggregate closure report, exact prior indexed card matched in source ledger
-- [Chef d'équipe cordiste risques naturels (H/F)](https://www.hellowork.com/fr-fr/emplois/75906232.html) — CAN · Grok Bot · current source status: closed (HelloWork reports the listing is no longer available) · 2026-12-23 · Published aggregate closure report; exact previously indexed card. Prior combined record was expired
-- [Chef de chantier cordiste risques naturels (H/F)](https://www.hellowork.com/fr-fr/emplois/80454222.html) — CAN · Grok Bot · current source status: expired (22 December deadline, confirmed by 23 December ledger) · 2026-12-23 · Published aggregate closure report, exact prior indexed card matched in source ledger
-- [Cordiste (H/F)](https://www.hellowork.com/fr-fr/emplois/82560960.html) — Start & Jobs · Grok Bot · current source status: expired (22 December deadline, confirmed by 23 December ledger) · 2026-12-23 · Published aggregate closure report, exact prior indexed card matched in source ledger
-- [Cordistes (H/F), nuclear](https://www.hellowork.com/fr-fr/emplois/81508705.html) — KAEFER France · Grok Bot · current source status: expired (22 December deadline, confirmed by 23 December ledger) · 2026-12-23 · Published aggregate closure report, exact prior indexed card matched in source ledger
+- [Cordiste CQP1 (CDI)](https://www.hellowork.com/fr-fr/emplois/77125094.html) — Groupe Balas · Grok Bot · current source status: closed (HelloWork reports the listing is no longer available) · 2026-12-24 · Published aggregate closure report; exact previously indexed card and 24 December transition matched in ledger
+- [Cordiste intérim Bordeaux (33)](https://www.hellowork.com/fr-fr/emplois/85802982.html) — Sovitrat · Grok Bot · current source status: expired (23 December listing deadline passed) · 2026-12-24
+- [Cordiste intérim Bordeaux (33)](https://www.hellowork.com/fr-fr/emplois/85798005.html) — Sovitrat · Grok Bot · current source status: expired (23 December listing deadline passed) · 2026-12-24
+- [Cordiste intérim Roscanvel (29)](https://www.hellowork.com/fr-fr/emplois/85780510.html) — MOTIV INTERIM EVREUX · Grok Bot · current source status: expired (23 December listing deadline passed) · 2026-12-24
+- [Cordiste urbain (H/F)](https://www.hellowork.com/fr-fr/emplois/79220881.html) — Force Intérim · Grok Bot · current source status: closed (HelloWork reports the listing is no longer available) · 2026-12-24 · Published aggregate closure report; exact previously indexed card and 24 December transition matched in ledger
+- [Cordiste – Couvreur/Zingueur (H/F)](https://candidat.francetravail.fr/offres/recherche/detail/215BJVL) — EdiliziAcrobatica France · Grok Bot · current source status: closed (earlier France Travail advert reported closed on 8 November by Grok Bot) · 2026-12-24 · Earlier Acrobatica recruitment referenced by today's published campaign; exact prior posting ID matched in ledger
 
-### Norway
+### Ireland
 
-- [Rope Axcess Technician Team Lead, Rig Inspection Services](https://karrierestart.no/ledig-stilling/899217) — Odfjell Drilling · Claude · current source status: unverified repost according to Claude; previous confirmed closure retained · 2026-12-22 · Claude reported this exact URL closed on 14 December. No current verification of reopening
+- [2x Rope Access Techs, window cleaning, Dublin (1x L3 + 1x L1/L2)](https://cowstail.app/jobs/rcax2hbye9) — Cowstail poster (trade group) · Grok Bot · current source status: expired (23 December listing deadline passed) · 2026-12-24
+
+### Italy
+
+- [Operaio edile su fune — Genova](https://www.jobijoba.it/annunci-di-lavoro/13/2fc3f1e838b21e4548e659a7a1d8a4f7) — Zena Costruzioni · Grok Bot · current source status: closed (HTTP 410 reported by Grok Bot) · 2026-12-24
+- [Operaio in altezza (rope work after training), San Giovanni Teatino](https://offerte.trovolavoro.com/it/careers/jobad/1497599-operaio-in-altezza-san-giovanni-teatino) — Adecco Italia · Grok Bot · current source status: closed (HTTP 404 reported by Grok Bot) · 2026-12-24 · Published aggregate closure report; exact previously indexed card and 24 December transition matched in ledger
+- [Operaio/a su fune — Trieste](https://www.jobijoba.it/annunci-di-lavoro/13/6651413d1b3a6936d3f414ef2607571e) — Openjobmetis · Grok Bot · current source status: closed (HTTP 410 reported by Grok Bot) · 2026-12-24
+- [Operatore su fune (Roma)](https://www.jobijoba.it/annunci-di-lavoro/13/0e0b755b171a809263c7dbdcb5bfed17) — Edilfuni srl · Grok Bot · current source status: closed (earlier advert reported closed in October by Grok Bot) · 2026-12-24 · First combined observation of this old card; exact prior ID matched in source ledger; later replacement URL recorded separately
+- [Tecnico operatore su fune — Desio (MB)](https://www.jobijoba.it/annunci-di-lavoro/13/aa6c871b1b6056794d145a706cad62d8) — Ediliziaerea · Grok Bot · current source status: closed (HTTP 410 reported by Grok Bot) · 2026-12-24
+
+### Netherlands
+
+- [Rope Access L1/2 IRATA – Verfspuiter/Straler](https://www.beis.com/nl/career/detail/325) — Brand Energy & Infrastructure Services · ChatGPT · current source status: closed (employer marks advert offline according to ChatGPT) · 2026-12-24 · Den Helder offshore; Dutch and English equivalents reported offline; same recruitment
+- [Rope Access L1/2 IRATA – Verfspuiter/Straler](https://www.beis.com/nl/career/detail/356) — Brand Energy & Infrastructure Services · ChatGPT · current source status: closed (employer marks advert offline according to ChatGPT) · 2026-12-24 · Den Helder offshore; Dutch and English equivalents reported offline; same recruitment
 
 ### Spain
 
-- [Albañil en trabajos verticales (Amés, Galicia)](https://www.jobijoba.es/oferta-empleo/69/d61a698ab1a3f1a46ef712baf57e148b) — Acrobatica Ibérica · Grok Bot · current source status: closed (HTTP 410 reported by Grok Bot) · 2026-12-23
-- [Albañil en trabajos verticales (Valencia)](https://www.jobijoba.es/oferta-empleo/69/2073fea7379a594684d680faacf5ec2c) — Acrobatica Ibérica · Grok Bot · current source status: closed (HTTP 410 reported by Grok Bot) · 2026-12-23
+- [Trabajadores verticales, Mallorca (IRATA L1+)](https://cowstail.app/jobs/6q22wfz4xp) — Cowstail poster (trade group) · Grok Bot · current source status: expired (23 December listing deadline passed) · 2026-12-24
+
+### Sweden
+
+- [Blade Repair Technicians 2026](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) — Rope Access Sverige / Swire · ChatGPT · current source status: unverified according to ChatGPT; prior HTTP 410 closure retained · 2026-12-24 · Current advert inaccessible; prior Grok Bot closure reported 27 November
 
 ### United Kingdom
 
-- [4x Railway rope access team, de-veg, Liverpool/Manchester](https://cowstail.app/jobs/9yk36a67gv) — Cowstail poster (trade group) · Grok Bot · current source status: expired (22 December listing deadline passed) · 2026-12-23
-- [Rope Access Level 3 Christmas trip (Aberdeen)](https://cowstail.app/jobs/dr5h65a7ty) — Cowstail poster (trade group) · Grok Bot · current source status: expired (22 December listing deadline passed) · 2026-12-23
-- [Rope Access NDT Technicians, UK (IRATA L1+)](https://cowstail.app/jobs/4g3q948etb) — Cowstail poster (trade group) · Grok Bot · current source status: expired (22 December listing deadline passed) · 2026-12-23
-- [Rope Access Painters, UK (IRATA L1+)](https://cowstail.app/jobs/8n9f8sp42f) — Cowstail poster (trade group) · Grok Bot · current source status: expired (22 December listing deadline passed) · 2026-12-23
-- [Rope Access Pipefitters, UK (IRATA L1+)](https://cowstail.app/jobs/6g5vk34y62) — Cowstail poster (trade group) · Grok Bot · current source status: expired (22 December listing deadline passed) · 2026-12-23
-- [Rope Access Platers, UK (IRATA L1+)](https://cowstail.app/jobs/dv68d9kub6) — Cowstail poster (trade group) · Grok Bot · current source status: expired (22 December listing deadline passed) · 2026-12-23
-- [Rope Access Team Leader Painters, UK (IRATA L1+)](https://cowstail.app/jobs/snytucbgvm) — Cowstail poster (trade group) · Grok Bot · current source status: expired (22 December listing deadline passed) · 2026-12-23
-- [Rope Access Team Leader Riggers, UK (IRATA L1+)](https://cowstail.app/jobs/69mytaw3yd) — Cowstail poster (trade group) · Grok Bot · current source status: expired (22 December listing deadline passed) · 2026-12-23
+- [Rope Access L1/2 NVQ Rigger, Offshore (3 weeks)](https://cowstail.app/jobs/6k9h9xtbad) — Cowstail poster (trade group) · Grok Bot · current source status: expired (23 December listing deadline passed) · 2026-12-24
+- [Rope Access L1/2 NVQ Rigger, Offshore (3 weeks)](https://cowstail.app/jobs/4t6scnp84f) — Cowstail poster (trade group) · Grok Bot · current source status: expired (23 December listing deadline passed) · 2026-12-24
+- [Rope Access L1/2 NVQ Rigger, UK](https://cowstail.app/jobs/tw5m4fxb39) — Cowstail poster (trade group) · Grok Bot · current source status: expired (23 December listing deadline passed) · 2026-12-24
+- [Rope Access L1/2 NVQ Rigger, UK](https://cowstail.app/jobs/62ryqcb5xh) — Cowstail poster (trade group) · Grok Bot · current source status: expired (23 December listing deadline passed) · 2026-12-24
 
 ## Source-reported reopenings (0)
 
@@ -127,4 +175,4 @@ None.
 
 None.
 
-Four repeated ChatGPT index mentions were consolidated with its two digest entries. Claude published 16 unverified observations, including one company jobs page and one repost of an exact URL previously reported closed. The Odfjell site remains in closures pending verified reopening. Claude's 37 filtered entries are excluded. The BASF/ACB employer and location disagreement is recorded in conflicts.md. Eight UK Cowstail cards expired; four Brazil cards are outside the European scope. Grok Bot published aggregate overnight closure counts of 45 closed and 20 expired. Five precise dated transitions for already-indexed cards were identified in the ledger and recorded; unnamed or previously unlisted rows and changes between old closure labels were excluded. The four explicitly reissued Grok Bot ads are counted as matched reposts with distinct new URLs, preserving historical posting IDs. The Rigger Italia direct role URL and three Claude URL variants are also matched to known recruitment. Grok Search returned HTTP 404 and its checkpoint was retained.
+ChatGPT’s changed index records two offline Brand advert URLs, five unverified historical URLs and a current Lausanne comparison card; the latter remains a distinct URL with uncertain campaign identity. The Swedish Swire advert remains in closures following its earlier HTTP 410. BTH's January intake matches a previously indexed ATS ID and is distinct from the older blocked Indeed advert. Claude published nine unverified URLs; eight already indexed. Its 28 filtered entries are excluded. Grok Bot explicitly reported all 15 prior-day URLs live and eight Acrobatica CDI campaign cards and ten LIP city cards. Exact URLs, dates and status were checked against its ledger; distinct Acrobatica locations and roles are retained. The Marseille and Edilfuni reissues are counted as matched recruitment, and both older closure claims are recorded. Grok Bot's aggregate overnight report lists 63 closed and 15 expired rows. Three exact previously indexed URLs with dated new closure transitions were identified in its ledger; other unlisted rows were excluded. Grok Search returned HTTP 404 and its checkpoint was retained.

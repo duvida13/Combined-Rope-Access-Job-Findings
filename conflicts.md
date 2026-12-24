@@ -607,3 +607,11 @@ The cumulative vacancy row remains under Norway pending a confirmable location. 
 ## Odfjell team lead 899217 — unverified repost after confirmed closure
 
 - Claude reported the exact URL closed on 14 December. Its 22 December digest lists an unverified repost, with no confirmation of reopening. The combined run retains the prior closure in its closure section and records the new source claim. [14 December digest](https://github.com/duvida13/rope-access-job-search/blob/f67e6729fbb8cc161ae48c4f0aef24d2adb84b31/digests/2026-12-14.md) · [22 December digest](https://github.com/duvida13/rope-access-job-search/blob/531c0ed2365b58ec3e9a1a5b4b0992120e0e1f79/digests/2026-12-22.md)
+
+## Swire Sweden 6921840 — inaccessible historical listing
+
+- ChatGPT’s 24 December index reports the specific advert inaccessible and unverified. Grok Bot previously reported HTTP 410 on 27 November. The prior closure is retained pending verified reopening. [ChatGPT index](https://github.com/duvida13/ChatGPT-Daily-Job-Search-Rope-Access-/blob/d2acd1f17ac2fa38fa9255385c74862a04fcb9c0/seen-jobs.md) · [Earlier closure report](https://github.com/duvida13/GROK-BOT/blob/5731d01b1e4d5abb3e3be6a3826d71c600c14903/finds/2026-11-27.md)
+
+## BTH Mouscron — distinct January intake
+
+- ChatGPT’s 24 December index identifies the older Indeed advert as blocked and the January Teamtailor intake as a separate L2/L3-only recruitment. The exact ATS ID 8695355 was already indexed in the combined history. [ChatGPT index](https://github.com/duvida13/ChatGPT-Daily-Job-Search-Rope-Access-/blob/d2acd1f17ac2fa38fa9255385c74862a04fcb9c0/seen-jobs.md)
